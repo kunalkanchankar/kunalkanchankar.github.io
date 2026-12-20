@@ -1,217 +1,934 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
-   
-</head>
-<body>
-    <div id="header">
-        <div class="container">
-            <nav>
-                <img src="images/symbol.png" class="logo">
-                <ul id="sidemenu">
-                    <li><a href="#header">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>        
-                    <img class="fas" onclick="closemenu()"  src="images/cross.png" alt="">
-                </ul>
-                <img class="fas" src="images/menu.png" onclick="openmenu()" alt="">
-            </nav>
-            <div class="header-text">
-                <p>Software Engineer</p>
-                <h1>Hi, I'm <span>Kunal</span><br>kanchankar From India <br>Welcome to My Portfolio</h1>
-            </div>
-        </div>
-    </div>
-    <!-- ------------------about -->
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="about-col-1">
-                    <img src="images/Picture2.jpg" alt="">
-                </div>
-
-                <div class="about-col-2">
-                    <h1 class="sub-title">About Me</h1>
-                    <p class="me">I am Kunal Kanchankar, an aspiring software developer ready to kick-start my professional journey in the dynamic world of software development. I am poised to contribute positively to the field as a fresher. I have a potent command of multiple programming languages, including Java, HTML, CSS, and Python. My ability to work with these languages provides me to contribute effectively to software development projects. As a continuous learner, I actively seek ways to expand my skill set. By engaging in personal projects and online coding platforms, I further develop my understanding of software engineering best practices.</p>
-                    <div class="tab-titles">
-                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
-                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
-                        <p class="tab-links" onclick="opentab('education')">Education</p>
-                    </div>
-                    <div class="tab-contents active-tab" id="skills">
-                        <ul>
-                            <li><span>Front-End Development</span><br>HTMl <br>CSS <br>JavaScript <br>BootStrap</li>
-                            <li><span>Back-End Development</span><br>Java Technology <br>Python <br>PHP </li>
-                            <li><span>System Languages</span><br>C-Programming <br>C++ Programming  </li>
-                            <li><span>DataBase Languages</span><br>DBMS <br>MySQL <br>NoSQL</li>
-                            <li><span>Platforms</span><br>Android <br>Google <br>Windows  </li>
-                        </ul>
-                    </div>
-                    <div class="tab-contents" id="experience">
-                        <ul>
-                            <li><span>2025 - current</span><br>Assistant Professor at G.H Raisoni, Nagpur.</li>
-                            <li><span>2019 - 2025</span><br>Programming Tutor at Disha Computer Institute, Nagpur.</li>
-                            <li><span>2023 - 2024</span><br>T&P Advance Program on Java Full Stack Development Using Angular at Anudip Foundation, Mumbai.<br>Full Stack Web-Development Intership at Infovirtech, Nagpur.</li>
-                            <li><span>2020 - 2024</span><br>Programming Tutor at Arya Computer Institute (MKCL), Nagpur.</li>
-                            
-                        </ul>
-                    </div>
-                    <div class="tab-contents" id="education">
-                        <ul>
-                            <li><span>2026</span><br>Master's of Technology (CSE) from Nagpur </li>
-                            <li><span>2023</span><br>Bechlor's of Engineering (CSE) from Nagpur </li>
-                            <li><span>2020</span><br>Computer Science Polytechnic from Nagpur.</li>
-                            <li><span>2016</span><br>10<sup>th </sup>SSC Board from Nagpur.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- ------------------------------Services------------ -->
-    <div id="services">
-        <div class="container">
-            <h1 class="sub-title">My Services</h1>
-            <div class="services-list">
-                <div>
-                    <h2>Web Development</h2>
-                    <p>I'm here to bring your online presence to life. I specialize in creating responsive and visually appealing websites that align with your brand and business goals. From custom web applications to e-commerce platforms, I have the expertise to deliver dynamic and user-friendly web solutions. </p>
-                    <a href="https://en.wikipedia.org/wiki/Web_development">learn more</a>
-                </div>
-                <div>
-                    <h2>Software Development</h2>
-                    <p>I offer tailored solutions to bring your ideas to life. With a passion for innovation and a commitment to quality code, I specialize in custom software development, web applications, and mobile app development. Whether you're a startup in need of a digital presence or an established business seeking software enhancements, I bring expertise and creativity to the table. Let's collaborate to create efficient and elegant software solutions that meet your unique needs.</p>
-                    <a href="https://en.wikipedia.org/wiki/Software_development">learn more</a>
-                </div>
-                <div>
-                    <h2>Application Development</h2>
-                    <p> I'm here to turn your concepts into functional and user-friendly applications. Whether you require mobile apps, web applications, or software solutions, I specialize in crafting efficient and innovative applications. My passion lies in delivering applications that not only meet your business needs but also provide an exceptional user experience.</p>
-                    <a href="https://en.wikipedia.org/wiki/Mobile_app_development">learn more</a>
-                </div>
-            </div>
-        </div>
-
-    </div>
-<!-- -----------------------portfolio --------------- -->
-    <div id="portfolio">
-        <div class="container">
-            <h1 class="sub-title">My Work</h1>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/3bg.jpg" alt="">
-                    <div class="layer">
-                        <h3>Shopping-Cart WebSite</h3>
-                        <p>The Shopping-Cart Website is a dynamic web application developed using the Python programming language, closely integrated with a MySQL database. The primary objective of this project is to facilitate efficient shop management by providing a platform for handling shop billing and organizing products in a systematic manner.</p>
-                        <a href="https://github.com/kunalkanchankar/Shopping-Managment-System-using-Python" target="_blank"><img src="images/forward.png" alt="Social Media Icon"></a>
-                        
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/2bg.jpg" alt="">
-                    <div class="layer">
-                        <h3>Library Managment System</h3>
-                        <p>The Library Management System is a comprehensive software solution designed to efficiently manage library resources, streamline operations, and provide an enhanced experience for librarians and patrons. Developed in Java, this project leverages the power of MySQL for robust data manipulation and incorporates user-friendly UI features to make the system engaging and accessible.</p>
-                        <a href="https://github.com/kunalkanchankar/LibraryManagment" target="_blank"><img src="images/forward.png" alt="Social Media Icon"></a>
-                        
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/1bg.jpg" alt="">
-                    <div class="layer">
-                        <h3>Automated Cart Mobile Application</h3>
-                        <p>The Project is based on Java Program using Android
-                            Studio to build Mobile Applicaiton Named as "TROlly"
-                            and also used embedded chip to read barcode. Main
-                            Objective to build this project is to reduce the waiting
-                            time of customer in billing counter and get a new
-                            experiences to customers while shopping. This Project is
-                            published in IJRAR Publication's, also uploaded in
-                            ResearchGate.</p>
-                        <a href="https://github.com/kunalkanchankar/RGCERTROlly" target="_blank"><img src="images/forward.png" alt="Social Media Icon"></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- ------------------------------------contact------------------------------ -->
-
-    <div id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-title">Contact Me</h1>
-                    <p>Mail TO : enjoyfulllife2024@gmail.com</p>
-                    <!-- <div class="social-media-icon" >
-                        <a href="mailto:enjoyfulllife2024@gmail.com" target="_blank"><img src="images/mail.png" alt="Social Media Icon"></a>
-                        <a href="https://kunalkanchankar.blogspot.com/" target="_blank"><img src="images/Blogger.png" alt="Social Media Icon"></a>
-                        <a href="#" target="_blank"><img src="images/twiter.png" alt="Social Media Icon"></a>
-                        <a href="https://www.linkedin.com/in/kunal-kanchankar-49b423235/" target="_blank"><img src="images/linkedin.png" alt="Social Media Icon"></a>
-                        <a href="https://github.com/kunalkanchankar" target="_blank"><img src="images/github.png" alt="Social Media Icon"></a>
-                    </div> -->
-                    <!-- <a href="images/Kunal_kanchankar_CV.pdf" download class="btn btn2">Download My CV</a> -->
-                    <div class="social-icons">
-                        
-                        <i class=""></i>
-                        <a href="mailto:kanchankarkunal18@gmail.com" class="icon"><i class="fa-solid fa-envelope"></i></a>
-                        <a href="https://enjoyfullcodes.blogspot.com/" target="_blank" class="icon"><i class="fa-brands fa-blogger"></i></a>
-                        <a href="#" class="icon"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.linkedin.com/in/kunal-kanchankar-49b423235/" target="_blank" class="icon"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://github.com/kunalkanchankar" target="_blank" class="icon"><i class="fab fa-github"></i></a>
-                    </div>
-                    <a href="images/kunal_kanchankar.pdf" download class="btn btn2">Download My CV</a>
-                    
-                </div>
-                <div class="contact-right">
-                    <form>
-                        <input type="text" name="Name" id="" placeholder="Your Name" required>
-                        <input type="text" name="Email" id="" placeholder="Your Email" required>
-                        <textarea name="Message" id="" cols="30" rows="6" placeholder="Your Message"></textarea>
-                        <button type="submit" class="btn btn2">Submit</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-        <div class="copyright">
-            <p>Copyright @Libra?Kunal. Made with by Me</p>
-        </div>
-    </div>
-
-
+    <title>Kunal Kanchankar | Final Year Project Mentor & Developer</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Three.js for 3D Background Theme -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script>
-        var tablinks = document.getElementsByClassName("tab-links");
-        var tabcontents = document.getElementsByClassName("tab-contents");
-
-        function opentab(tabname){
-            for(tablink of tablinks){
-                tablink.classList.remove("active-link");
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
             }
-            for(tabcontent of tabcontents){
-                tabcontent.classList.remove("active-tab");
-            }
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab");
         }
     </script>
-    <script>
-        var sidemenu = document.getElementById("sidemenu")
-
-        function openmenu(){
-            sidemenu.style.right = "0";
+    <style>
+        /* Custom subtle animations and scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+        
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
         }
         
-        function closemenu(){
-            sidemenu.style.right = "-200px";
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
         }
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+
+        /* 3D Theme Canvas & Perspective Tilt */
+        #bg-3d-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .tilt-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.25s ease-out, box-shadow 0.25s ease-out, border-color 0.25s ease-out;
+            will-change: transform;
+        }
+        .tilt-3d:hover {
+            box-shadow: 0 25px 50px -12px rgba(59, 130, 246, 0.25);
+        }
+        .content-layer {
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white">
+
+    <!-- 3D Interactive Background Canvas -->
+    <canvas id="bg-3d-canvas"></canvas>
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform">
+                        KK
+                    </div>
+                    <div class="hidden sm:block">
+                        <span class="font-bold text-white tracking-tight">Kunal Kanchankar</span>
+                        <span class="block text-[10px] text-blue-400 font-medium uppercase tracking-wider -mt-1">Project Mentor & Dev</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+                    <a href="#home" class="hover:text-white transition-colors">Home</a>
+                    <a href="#about" class="hover:text-white transition-colors">About Me</a>
+                    <a href="#services" class="hover:text-white transition-colors">Services</a>
+                    <a href="#projects" class="hover:text-white transition-colors">Portfolio</a>
+                    <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                    <a href="#submit-project" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-all shadow-md shadow-blue-600/25">
+                        Book a Project
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-5 space-y-2">
+            <a href="#home" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white">Home</a>
+            <a href="#about" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white">About Me</a>
+            <a href="#services" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white">Services</a>
+            <a href="#projects" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white">Portfolio</a>
+            <a href="#experience" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white">Experience</a>
+            <a href="#submit-project" class="mobile-link block px-3 py-2.5 mt-2 rounded-lg bg-blue-600 text-center text-white font-semibold">Book a Project</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="content-layer relative pt-28 pb-20 sm:pt-36 sm:pb-28 overflow-hidden">
+        <!-- Ambient Background Glow -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[450px] bg-blue-600/15 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-indigo-600/10 blur-[100px] rounded-full pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs sm:text-sm font-medium mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Accepting Final Year Diploma & B.Tech Projects
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        Turn Your Final Year Idea Into a <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Working Project</span>
+                    </h1>
+                    <p class="mt-6 text-base sm:text-lg text-slate-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Hi, I'm <strong class="text-slate-200">Kunal Kanchankar</strong> — Assistant Professor, Teaching Assistant & Full Stack Developer from Nagpur. I help <strong class="text-slate-200">Diploma & B.Tech students</strong> build industry-grade Web Development, Software, and AI projects with complete documentation and mentorship.
+                    </p>
+                    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#submit-project" class="px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold shadow-lg shadow-blue-600/25 flex items-center justify-center gap-2 transition-all">
+                            <i class="fa-solid fa-paper-plane"></i> Submit Your Project Details
+                        </a>
+                        <a href="#services" class="px-6 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-semibold flex items-center justify-center gap-2 transition-all">
+                            Explore Services <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="mt-12 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0 pt-8 border-t border-slate-800/80">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-bold text-white">400+</div>
+                            <div class="text-xs text-slate-400 mt-1">Students Taught</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-bold text-white">5+ Yrs</div>
+                            <div class="text-xs text-slate-400 mt-1">Training Exp.</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-bold text-white">100%</div>
+                            <div class="text-xs text-slate-400 mt-1">Viva Ready Code</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Profile Card -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="tilt-3d w-full max-w-md bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="absolute -top-3 -right-3 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">
+                            M.Tech CSE
+                        </div>
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-white text-2xl font-bold shadow-lg">
+                                KK
+                            </div>
+                            <div>
+                                <h2 class="text-xl font-bold text-white">Kunal Kanchankar</h2>
+                                <p class="text-sm text-blue-400">Assistant Professor / TA</p>
+                                <p class="text-xs text-slate-400 mt-0.5"><i class="fa-solid fa-location-dot mr-1"></i>Nagpur, Maharashtra, India</p>
+                            </div>
+                        </div>
+                        <div class="space-y-3 text-sm border-t border-slate-800 pt-5">
+                            <div class="flex items-center justify-between text-slate-300">
+                                <span class="text-slate-400"><i class="fa-solid fa-phone w-5 text-blue-400"></i> Phone</span>
+                                <a href="tel:+919766748159" class="font-medium hover:text-blue-400 transition-colors">+91 9766748159</a>
+                            </div>
+                            <div class="flex items-center justify-between text-slate-300">
+                                <span class="text-slate-400"><i class="fa-solid fa-envelope w-5 text-blue-400"></i> Email</span>
+                                <a href="mailto:kanchankarkunal18@gmail.com" class="font-medium hover:text-blue-400 transition-colors truncate max-w-[200px]">kanchankarkunal18@gmail.com</a>
+                            </div>
+                            <div class="flex items-center justify-between text-slate-300">
+                                <span class="text-slate-400"><i class="fa-solid fa-graduation-cap w-5 text-blue-400"></i> Specialization</span>
+                                <span class="font-medium text-right">Web, Java, Python & AI</span>
+                            </div>
+                        </div>
+                        <div class="mt-6 pt-5 border-t border-slate-800">
+                            <p class="text-xs text-slate-400 mb-3 font-medium uppercase tracking-wider">Core Tech Stack</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-medium text-blue-300">Java / SpringBoot</span>
+                                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-medium text-emerald-300">Python / OpenCV</span>
+                                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-medium text-amber-300">PHP & MySQL</span>
+                                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-medium text-purple-300">Angular / JS</span>
+                                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-medium text-cyan-300">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section id="services" class="content-layer py-20 bg-slate-900/40 backdrop-blur-sm border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">What I Offer</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Final Year Project Development Services</h2>
+                <p class="text-slate-400 mt-4">End-to-end development, source code walkthroughs, and mentorship tailored specifically for <strong class="text-slate-200">Diploma & B.Tech (CSE / IT)</strong> students.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-blue-500/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Web Development Projects</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Full-stack responsive web applications including e-commerce, portals, and management systems with database connectivity and authentication.</p>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>HTML, CSS, JS, Bootstrap</li>
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>PHP & MySQL / MongoDB</li>
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Angular & SpringBoot REST APIs</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-indigo-500/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Software Development</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Robust desktop and enterprise applications built with clean object-oriented architecture, Hibernate, JDBC, and secure backends.</p>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Java (J2EE, SpringBoot, Hibernate)</li>
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>C / C++ & Python Applications</li>
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Android Studio Mobile Apps</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-emerald-500/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">AI, Python & Smart Systems</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Innovative minor & major projects using Python, OpenCV, NLP, and real-time detection simulations for research-oriented students.</p>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>OpenCV Detection & Alerts</li>
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>NLP & Academic AI Models</li>
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Research Paper Guidance (IJRAR)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Value Added Banner -->
+            <div class="mt-10 bg-gradient-to-r from-blue-900/40 to-indigo-900/40 border border-blue-500/20 rounded-2xl p-6 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-start gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white">Includes 1-on-1 Code Explanation & Documentation Support</h4>
+                        <p class="text-sm text-slate-300 mt-1">Having served as a Minor/Major Project Incharge at G. H. Raisoni University, I make sure you understand every line of code for your external viva.</p>
+                    </div>
+                </div>
+                <a href="#submit-project" class="shrink-0 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-colors">
+                    Request Quote
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT ME & EDUCATION ==================== -->
+    <section id="about" class="content-layer py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <!-- About Text & Skills -->
+                <div class="lg:col-span-6">
+                    <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">About Me</span>
+                    <h2 class="text-3xl font-bold text-white mt-2 mb-5">Educator, Mentor & Full Stack Developer</h2>
+                    <p class="text-slate-400 leading-relaxed mb-4">
+                        I am a motivated and dedicated Computer Science Engineering professional with deep expertise in programming, web development, databases, and emerging technologies. My passion lies in teaching, research, and guiding students in technical subjects and academic projects.
+                    </p>
+                    <p class="text-slate-400 leading-relaxed mb-8">
+                        With over <strong class="text-slate-200">400+ students trained</strong> across programming institutes and university labs, I bring practical industry experience together with academic precision to help students excel in their final year submissions.
+                    </p>
+
+                    <!-- Technical Skills Grid -->
+                    <h3 class="text-lg font-bold text-white mb-4">Technical Skills</h3>
+                    <div class="space-y-4">
+                        <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                            <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Programming Languages</span>
+                            <p class="text-sm text-slate-200 mt-1">C, C++, Java, Python</p>
+                        </div>
+                        <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                            <span class="text-xs font-semibold text-indigo-400 uppercase tracking-wider">Web Development</span>
+                            <p class="text-sm text-slate-200 mt-1">HTML, CSS, JavaScript, PHP, Angular, Bootstrap</p>
+                        </div>
+                        <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                            <span class="text-xs font-semibold text-emerald-400 uppercase tracking-wider">Frameworks, Databases & Tools</span>
+                            <p class="text-sm text-slate-200 mt-1">SpringBoot, Hibernate, JDBC, J2EE, SMTP, MySQL, MongoDB (NoSQL), Android Studio, NetBeans, Visual Studio, GitHub</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Timeline -->
+                <div class="lg:col-span-6">
+                    <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">Academic Background</span>
+                    <h2 class="text-3xl font-bold text-white mt-2 mb-6">Education</h2>
+                    <div class="space-y-5 relative before:absolute before:inset-y-0 before:left-5 before:w-0.5 before:bg-slate-800">
+                        <!-- Masters -->
+                        <div class="relative pl-14">
+                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-blue-500 ring-4 ring-slate-950"></div>
+                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+                                <span class="text-xs font-semibold text-blue-400">Jul '26 • Nagpur</span>
+                                <h3 class="text-base font-bold text-white mt-1">Master's in Computer Science and Engineering</h3>
+                                <p class="text-sm text-slate-400 mt-0.5">G. H. Raisoni SkillTech Nagpur University</p>
+                            </div>
+                        </div>
+                        <!-- Bachelors -->
+                        <div class="relative pl-14">
+                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-950"></div>
+                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+                                <span class="text-xs font-semibold text-indigo-400">Aug '23 • Nagpur | GPA: 6.11</span>
+                                <h3 class="text-base font-bold text-white mt-1">Bachelor's in Computer Science and Engineering</h3>
+                                <p class="text-sm text-slate-400 mt-0.5">Rajiv Gandhi College of Engineering and Research (RGCER)</p>
+                            </div>
+                        </div>
+                        <!-- Diploma -->
+                        <div class="relative pl-14">
+                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-slate-950"></div>
+                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+                                <span class="text-xs font-semibold text-emerald-400">Jan '20 • Nagpur | GPA: 6.77</span>
+                                <h3 class="text-base font-bold text-white mt-1">Diploma in Computer Science</h3>
+                                <p class="text-sm text-slate-400 mt-0.5">Anjuman Polytechnic College, Sadar</p>
+                            </div>
+                        </div>
+                        <!-- High School -->
+                        <div class="relative pl-14">
+                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-cyan-500 ring-4 ring-slate-950"></div>
+                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+                                <span class="text-xs font-semibold text-cyan-400">Mar '16 • Nagpur | GPA: 6.34</span>
+                                <h3 class="text-base font-bold text-white mt-1">High School in SSC</h3>
+                                <p class="text-sm text-slate-400 mt-0.5">Blue Diamond English High School</p>
+                            </div>
+                        </div>
+                        <!-- Certifications -->
+                        <div class="relative pl-14">
+                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-amber-500 ring-4 ring-slate-950"></div>
+                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+                                <span class="text-xs font-semibold text-amber-400">Jan '24 • Certifications</span>
+                                <h3 class="text-base font-bold text-white mt-1">Professional Credentials</h3>
+                                <p class="text-sm text-slate-400 mt-0.5">Advanced Program on Java Full Stack Development • Postman API</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE SECTION ==================== -->
+    <section id="experience" class="content-layer py-20 bg-slate-900/40 backdrop-blur-sm border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">Career Journey</span>
+                <h2 class="text-3xl font-bold text-white mt-2">Work & Teaching Experience</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+                    <div class="flex items-start justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-bold text-white text-lg">Teaching Assistant</h3>
+                            <p class="text-blue-400 text-sm">G. H. Raisoni University, Amravati (Nagpur)</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold shrink-0">Feb '25 – Present</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Class Incharge, Lab Incharge, and Minor/Major Project Incharge for B.Tech students. Taught NLP, Web Development, DBMS, MongoDB, and Python to 3rd and final-year students with hands-on project guidance and documentation.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+                    <div class="flex items-start justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-bold text-white text-lg">Technical Trainer / Programming Tutor</h3>
+                            <p class="text-blue-400 text-sm">Disha Computer Institute, Nagpur</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold shrink-0">Mar '19 – Apr '25</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Taught 400+ students academic-level programming languages including C, C++, Java, Python, and Web Development through classroom teaching and personalized one-to-one sessions.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+                    <div class="flex items-start justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-bold text-white text-lg">Java Development using Angular</h3>
+                            <p class="text-blue-400 text-sm">Anudip Foundation (Remote)</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold shrink-0">Sep '23 – Jan '24</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Built full-stack web applications using Java SpringBoot, Angular, and MySQL with secure user authentication and RESTful APIs.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+                    <div class="flex items-start justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-bold text-white text-lg">Full Stack Web Developer</h3>
+                            <p class="text-blue-400 text-sm">INFOVIRTECH (Remote) • Arya Institute MKCL</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold shrink-0">2020 – 2024</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Developed responsive web solutions and delivered technical training as a programming tutor at Arya Computer Institute MKCL, Nagpur.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECTS ==================== -->
+    <section id="projects" class="content-layer py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">Portfolio</span>
+                <h2 class="text-3xl font-bold text-white mt-2">Featured Academic & Web Projects</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-blue-500/40 transition-all">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 text-xs font-semibold">AI & Computer Vision</span>
+                        <span class="text-xs text-slate-500">May '26 • GH Raisoni</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Accident and Crime Detection Simulation</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Developed using Python, OpenCV, and AI-based techniques to monitor surveillance footage and detect accidents, suspicious activities, and public safety threats in real time with automated alerts.
+                    </p>
+                    <div class="flex flex-wrap gap-2 text-xs">
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Python</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">OpenCV</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">AI Alerts</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-indigo-500/40 transition-all">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 text-xs font-semibold">Full Stack Web</span>
+                        <span class="text-xs text-slate-500">Mar '25 • Anudip Foundation</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">EStateGo – Real Estate Portal</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Java SpringBoot and Angular web application backed by MySQL with security authentication, enabling users to buy, sell, and rent properties seamlessly.
+                    </p>
+                    <div class="flex flex-wrap gap-2 text-xs">
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Java SpringBoot</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Angular</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-emerald-500/40 transition-all">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold">Android & IoT • Published</span>
+                        <span class="text-xs text-slate-500">Feb '23 • RGCER</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">TROlly – Automated Shopping Trolley</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Java-based Android Studio mobile app integrated with a barcode reader chip to reduce customer billing wait times. Published in IJRAR & uploaded on ResearchGate.
+                    </p>
+                    <div class="flex flex-wrap gap-2 text-xs">
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Java</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Android Studio</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Barcode Hardware</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-amber-500/40 transition-all">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-semibold">Web Application</span>
+                        <span class="text-xs text-slate-500">Dec '22 • RGCER</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">CampusMaiDhundo – Online Purchase Site</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        A student-centric web platform allowing students to rent and buy educational products like laptops and books from fellow students using PHP & MySQL.
+                    </p>
+                    <div class="flex flex-wrap gap-2 text-xs">
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">HTML/CSS/JS</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">PHP</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STUDENT PROJECT SUBMISSION FORM ==================== -->
+    <section id="submit-project" class="content-layer py-20 bg-slate-900/60 backdrop-blur-sm border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">Get Started</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Submit Your Project Requirement</h2>
+                <p class="text-slate-400 mt-3 max-w-2xl mx-auto">
+                    Fill in your details below including your project title, preferred programming language, and target publish/submission date. I will get back to you promptly!
+                </p>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-10 shadow-2xl">
+                <form id="project-form" class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <!-- Student Name -->
+                        <div>
+                            <label for="studentName" class="block text-sm font-medium text-slate-300 mb-2">
+                                Full Name <span class="text-rose-400">*</span>
+                            </label>
+                            <input type="text" id="studentName" name="studentName" required placeholder="e.g., Rahul Sharma"
+                                class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                        </div>
+
+                        <!-- Contact Number -->
+                        <div>
+                            <label for="contactNumber" class="block text-sm font-medium text-slate-300 mb-2">
+                                Contact Number <span class="text-rose-400">*</span>
+                            </label>
+                            <input type="tel" id="contactNumber" name="contactNumber" required placeholder="+91 9876543210"
+                                class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <!-- Email ID -->
+                        <div>
+                            <label for="emailId" class="block text-sm font-medium text-slate-300 mb-2">
+                                Email ID <span class="text-rose-400">*</span>
+                            </label>
+                            <input type="email" id="emailId" name="emailId" required placeholder="student@example.com"
+                                class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                        </div>
+
+                        <!-- Target Date to Publish Project -->
+                        <div>
+                            <label for="publishDate" class="block text-sm font-medium text-slate-300 mb-2">
+                                Date to Publish / Submit Project <span class="text-rose-400">*</span>
+                            </label>
+                            <input type="date" id="publishDate" name="publishDate" required
+                                class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all [color-scheme:dark]">
+                        </div>
+                    </div>
+
+                    <!-- Project Title -->
+                    <div>
+                        <label for="projectTitle" class="block text-sm font-medium text-slate-300 mb-2">
+                            Project Title <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="text" id="projectTitle" name="projectTitle" required placeholder="e.g., Smart Attendance System using Face Recognition"
+                            class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                    </div>
+
+                    <!-- Preferred Language / Tech Stack -->
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="projectLanguage" class="block text-sm font-medium text-slate-300 mb-2">
+                                Language / Tech Stack to Develop <span class="text-rose-400">*</span>
+                            </label>
+                            <select id="projectLanguage" name="projectLanguage" required
+                                class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                                <option value="" disabled selected>Select a language / stack</option>
+                                <option value="Web Development (HTML, CSS, JS, PHP, MySQL)">Web Dev (HTML, CSS, JS, PHP, MySQL)</option>
+                                <option value="Java Full Stack (SpringBoot + Angular/React)">Java Full Stack (SpringBoot + Angular)</option>
+                                <option value="Python (AI / ML / OpenCV / Django / Flask)">Python (AI / OpenCV / Web)</option>
+                                <option value="Android Studio (Java)">Android App Development (Java)</option>
+                                <option value="C / C++ Software">C / C++ Software</option>
+                                <option value="MERN / MongoDB Web App">MongoDB / JavaScript Web App</option>
+                                <option value="Not Sure (Need Guidance)">Not Sure (Need Your Guidance)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="studentLevel" class="block text-sm font-medium text-slate-300 mb-2">
+                                Course Level
+                            </label>
+                            <select id="studentLevel" name="studentLevel"
+                                class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                                <option value="Diploma Final Year">Diploma Final Year</option>
+                                <option value="B.Tech / BE Final Year">B.Tech / BE Final Year</option>
+                                <option value="B.Tech Mini Project">B.Tech Mini Project</option>
+                                <option value="Other Academic">Other Academic Project</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="pt-2">
+                        <button type="submit" id="submit-btn" class="w-full py-4 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold text-base shadow-lg shadow-blue-600/25 flex items-center justify-center gap-2 transition-all disabled:opacity-60 disabled:cursor-not-allowed">
+                            <i class="fa-solid fa-paper-plane"></i> <span id="submit-btn-text">Submit Project Request</span>
+                        </button>
+                        <p class="text-center text-xs text-slate-500 mt-3">
+                            <i class="fa-solid fa-envelope-circle-check text-blue-400 mr-1"></i> Submissions are sent directly to <strong class="text-slate-400">kanchankarkunal18@gmail.com</strong>
+                        </p>
+                    </div>
+                </form>
+
+                <!-- Confirmation Modal / Message Box (Replaces alert) -->
+                <div id="form-success" class="hidden mt-6 p-6 rounded-xl bg-emerald-500/10 border border-emerald-500/30 animate-fade-in">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-emerald-400 text-2xl mt-0.5"></i>
+                        <div class="flex-1">
+                            <h4 id="success-heading" class="text-lg font-bold text-white">Project Request Sent!</h4>
+                            <p id="summary-text" class="text-sm text-slate-300 mt-1 leading-relaxed"></p>
+                            <div class="mt-4 flex flex-wrap gap-3">
+                                <a id="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition-colors">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i> Also Send via WhatsApp
+                                </a>
+                                <a id="email-btn" href="#" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition-colors">
+                                    <i class="fa-solid fa-envelope"></i> Open in Email App
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recently Submitted Preview List (Saved in LocalStorage) -->
+            <div id="saved-requests-container" class="hidden mt-10">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-lg font-bold text-white">Your Recent Submissions</h3>
+                    <button id="clear-requests-btn" class="text-xs text-rose-400 hover:text-rose-300 transition-colors">
+                        <i class="fa-solid fa-trash mr-1"></i> Clear List
+                    </button>
+                </div>
+                <div id="saved-requests-list" class="grid sm:grid-cols-2 gap-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="content-layer bg-slate-950/90 backdrop-blur-md border-t border-slate-800/80 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-center sm:text-left">
+                <p class="font-bold text-white">Kunal Kanchankar</p>
+                <p class="text-xs text-slate-500 mt-1">Gorewada Road, Nagpur, Maharashtra, India • +91 9766748159</p>
+            </div>
+            <div class="flex items-center gap-4 text-slate-400">
+                <a href="mailto:kanchankarkunal18@gmail.com" aria-label="Email" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-white hover:border-blue-500 transition-colors">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="tel:+919766748159" aria-label="Phone" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-white hover:border-blue-500 transition-colors">
+                    <i class="fa-solid fa-phone"></i>
+                </a>
+                <a href="https://wa.me/919766748159" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-emerald-400 hover:border-emerald-500 transition-colors">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Set minimum date for publishDate to today
+        const dateInput = document.getElementById('publishDate');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+
+        // LocalStorage helpers for recent submissions
+        const STORAGE_KEY = 'kunal_project_requests_v1';
+        const savedContainer = document.getElementById('saved-requests-container');
+        const savedList = document.getElementById('saved-requests-list');
+        const clearRequestsBtn = document.getElementById('clear-requests-btn');
+
+        function escapeHTML(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function renderSavedRequests() {
+            const items = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+            if (!items.length) {
+                savedContainer.classList.add('hidden');
+                savedList.innerHTML = '';
+                return;
+            }
+            savedContainer.classList.remove('hidden');
+            savedList.innerHTML = items.map(item => `
+                <div class="bg-slate-900/85 border border-slate-800 rounded-xl p-4 text-sm">
+                    <div class="flex items-start justify-between gap-2">
+                        <h4 class="font-bold text-white truncate">${escapeHTML(item.title)}</h4>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 shrink-0">${escapeHTML(item.date)}</span>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1">${escapeHTML(item.name)} • ${escapeHTML(item.level)}</p>
+                    <p class="text-xs text-emerald-400 mt-1"><i class="fa-solid fa-code mr-1"></i>${escapeHTML(item.language)}</p>
+                </div>
+            `).join('');
+        }
+
+        clearRequestsBtn.addEventListener('click', () => {
+            localStorage.removeItem(STORAGE_KEY);
+            renderSavedRequests();
+        });
+
+        // 3D Tilt Effect for Cards
+        document.querySelectorAll('.tilt-3d').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = ((y - centerY) / centerY) * -6;
+                const rotateY = ((x - centerX) / centerX) * 6;
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+            });
+        });
+
+        // Handle Project Form Submission (Direct to Email via FormSubmit + LocalStorage)
+        const form = document.getElementById('project-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const submitBtnText = document.getElementById('submit-btn-text');
+        const successBox = document.getElementById('form-success');
+        const successHeading = document.getElementById('success-heading');
+        const summaryText = document.getElementById('summary-text');
+        const whatsappBtn = document.getElementById('whatsapp-btn');
+        const emailBtn = document.getElementById('email-btn');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const entry = {
+                name: document.getElementById('studentName').value.trim(),
+                contact: document.getElementById('contactNumber').value.trim(),
+                email: document.getElementById('emailId').value.trim(),
+                title: document.getElementById('projectTitle').value.trim(),
+                language: document.getElementById('projectLanguage').value,
+                date: document.getElementById('publishDate').value,
+                level: document.getElementById('studentLevel').value
+            };
+
+            // Show sending state
+            submitBtn.disabled = true;
+            submitBtnText.textContent = 'Sending to Kunal\'s Email...';
+
+            // Save to localStorage for student's reference
+            const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+            existing.unshift(entry);
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(existing.slice(0, 6)));
+            renderSavedRequests();
+
+            // Build formatted message for WhatsApp & mailto fallback
+            const plainMessage = `Hello Kunal Sir,\n\nI would like to discuss my Final Year Project:\n- Name: ${entry.name}\n- Course: ${entry.level}\n- Contact: ${entry.contact}\n- Email: ${entry.email}\n- Project Title: ${entry.title}\n- Preferred Language: ${entry.language}\n- Target Publish Date: ${entry.date}`;
+
+            whatsappBtn.href = `https://wa.me/919766748159?text=${encodeURIComponent(plainMessage)}`;
+            emailBtn.href = `mailto:kanchankarkunal18@gmail.com?subject=${encodeURIComponent('Project Request: ' + entry.title)}&body=${encodeURIComponent(plainMessage)}`;
+
+            // Send directly to kanchankarkunal18@gmail.com via FormSubmit AJAX endpoint
+            try {
+                const response = await fetch('https://formsubmit.co/ajax/kanchankarkunal18@gmail.com', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        _subject: `New Project Request: ${entry.title} (${entry.name})`,
+                        _template: 'table',
+                        "Student Name": entry.name,
+                        "Course Level": entry.level,
+                        "Contact Number": entry.contact,
+                        "Student Email": entry.email,
+                        "Project Title": entry.title,
+                        "Preferred Language / Tech Stack": entry.language,
+                        "Target Publish / Submit Date": entry.date
+                    })
+                });
+
+                if (response.ok) {
+                    successHeading.textContent = 'Project Request Sent to Email!';
+                    summaryText.innerHTML = `Thank you, <strong class="text-white">${escapeHTML(entry.name)}</strong>! Your details for <strong class="text-white">"${escapeHTML(entry.title)}"</strong> (${escapeHTML(entry.language)}) targeting <strong class="text-white">${escapeHTML(entry.date)}</strong> have been sent directly to <strong class="text-white">kanchankarkunal18@gmail.com</strong>.`;
+                } else {
+                    throw new Error('Email service responded with an error');
+                }
+            } catch (err) {
+                successHeading.textContent = 'Request Saved — Ready to Send!';
+                summaryText.innerHTML = `Thank you, <strong class="text-white">${escapeHTML(entry.name)}</strong>! We couldn't auto-send right now (you may be offline or need to confirm your email once). Please click <strong class="text-white">Open in Email App</strong> or <strong class="text-white">Send via WhatsApp</strong> below to deliver it immediately.`;
+            } finally {
+                submitBtn.disabled = false;
+                submitBtnText.textContent = 'Submit Project Request';
+                successBox.classList.remove('hidden');
+                successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                form.reset();
+            }
+        });
+
+        // Initial render on load
+        renderSavedRequests();
+
+        // ==================== THREE.JS 3D BACKGROUND SCENE ====================
+        function init3DBackground() {
+            const canvas = document.getElementById('bg-3d-canvas');
+            if (!canvas || typeof THREE === 'undefined') return;
+
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+            camera.position.z = 30;
+
+            const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            renderer.setSize(window.innerWidth, window.innerHeight);
+
+            // Floating wireframe geometric core
+            const coreGeometry = new THREE.IcosahedronGeometry(11, 1);
+            const coreMaterial = new THREE.MeshBasicMaterial({
+                color: 0x3b82f6,
+                wireframe: true,
+                transparent: true,
+                opacity: 0.18
+            });
+            const coreMesh = new THREE.Mesh(coreGeometry, coreMaterial);
+            coreMesh.position.set(12, 0, -5);
+            scene.add(coreMesh);
+
+            // Outer torus ring
+            const ringGeometry = new THREE.TorusGeometry(15, 0.12, 16, 100);
+            const ringMaterial = new THREE.MeshBasicMaterial({
+                color: 0x6366f1,
+                transparent: true,
+                opacity: 0.25
+            });
+            const ringMesh = new THREE.Mesh(ringGeometry, ringMaterial);
+            ringMesh.position.set(12, 0, -5);
+            ringMesh.rotation.x = Math.PI / 3;
+            scene.add(ringMesh);
+
+            // Starfield / Particle Network
+            const particleCount = 450;
+            const positions = new Float32Array(particleCount * 3);
+            for (let i = 0; i < particleCount * 3; i++) {
+                positions[i] = (Math.random() - 0.5) * 90;
+            }
+            const particleGeometry = new THREE.BufferGeometry();
+            particleGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+            const particleMaterial = new THREE.PointsMaterial({
+                color: 0x60a5fa,
+                size: 0.28,
+                transparent: true,
+                opacity: 0.65
+            });
+            const particles = new THREE.Points(particleGeometry, particleMaterial);
+            scene.add(particles);
+
+            // Mouse parallax tracking
+            let mouseX = 0;
+            let mouseY = 0;
+            window.addEventListener('mousemove', (e) => {
+                mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
+                mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
+            });
+
+            // Handle resize
+            window.addEventListener('resize', () => {
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+            });
+
+            // Animation loop
+            function animate() {
+                requestAnimationFrame(animate);
+                coreMesh.rotation.x += 0.0025;
+                coreMesh.rotation.y += 0.0035;
+                ringMesh.rotation.z += 0.002;
+                particles.rotation.y += 0.0006;
+
+                camera.position.x += (mouseX * 3 - camera.position.x) * 0.03;
+                camera.position.y += (-mouseY * 2 - camera.position.y) * 0.03;
+                camera.lookAt(scene.position);
+
+                renderer.render(scene, camera);
+            }
+            animate();
+        }
+
+        window.addEventListener('load', init3DBackground);
     </script>
-<!--  
-<script src="script.js">
-</script> -->
 </body>
 </html>

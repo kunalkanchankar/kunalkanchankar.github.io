@@ -107,6 +107,7 @@
                     <a href="#services" class="hover:text-white transition-colors">Services</a>
                     <a href="#projects" class="hover:text-white transition-colors">Portfolio</a>
                     <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                    <a href="#title-checker" class="hover:text-white transition-colors">Title Checker</a>
                     <a href="#submit-project" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-all shadow-md shadow-blue-600/25">
                         Book a Project
                     </a>
@@ -126,6 +127,7 @@
             <a href="#services" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white">Services</a>
             <a href="#projects" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white">Portfolio</a>
             <a href="#experience" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white">Experience</a>
+            <a href="#title-checker" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white">Title Checker</a>
             <a href="#submit-project" class="mobile-link block px-3 py-2.5 mt-2 rounded-lg bg-blue-600 text-center text-white font-semibold">Book a Project</a>
         </div>
     </header>
@@ -192,10 +194,7 @@
                             </div>
                         </div>
                         <div class="space-y-3 text-sm border-t border-slate-800 pt-5">
-                            <div class="flex items-center justify-between text-slate-300">
-                                <span class="text-slate-400"><i class="fa-solid fa-phone w-5 text-blue-400"></i> Phone</span>
-                                <a href="tel:+919766748159" class="font-medium hover:text-blue-400 transition-colors">+91 9766748159</a>
-                            </div>
+                            
                             <div class="flex items-center justify-between text-slate-300">
                                 <span class="text-slate-400"><i class="fa-solid fa-envelope w-5 text-blue-400"></i> Email</span>
                                 <a href="mailto:kanchankarkunal18@gmail.com" class="font-medium hover:text-blue-400 transition-colors truncate max-w-[200px]">kanchankarkunal18@gmail.com</a>
@@ -221,304 +220,117 @@
         </div>
     </section>
 
-    <!-- ==================== SERVICES SECTION ==================== -->
-    <section id="services" class="content-layer py-20 bg-slate-900/40 backdrop-blur-sm border-y border-slate-800/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">What I Offer</span>
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Final Year Project Development Services</h2>
-                <p class="text-slate-400 mt-4">End-to-end development, source code walkthroughs, and mentorship tailored specifically for <strong class="text-slate-200">Diploma & B.Tech (CSE / IT)</strong> students.</p>
+    <!-- ==================== PROJECT TITLE AVAILABILITY & SIMILARITY CHECKER ==================== -->
+    <section id="title-checker" class="content-layer py-20 bg-slate-900/40 backdrop-blur-sm border-y border-slate-800/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">Previous Year Database</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Project Title Availability & Similarity Checker</h2>
+                <p class="text-slate-400 mt-3">
+                    Before finalizing your topic, check whether your project title has already been used in previous years, view similarity scores, and get practical <strong class="text-slate-200">innovation ideas</strong> to make your project stand out.
+                </p>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Service 1 -->
-                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-blue-500/50 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-globe"></i>
+            <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
+                <!-- Search Input -->
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <div class="relative flex-1">
+                        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-slate-500"></i>
+                        <input type="text" id="title-check-input" placeholder="Enter your proposed project title (e.g., Smart Attendance System using Face Recognition)"
+                            class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Web Development Projects</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Full-stack responsive web applications including e-commerce, portals, and management systems with database connectivity and authentication.</p>
-                    <ul class="space-y-2 text-xs text-slate-300">
-                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>HTML, CSS, JS, Bootstrap</li>
-                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>PHP & MySQL / MongoDB</li>
-                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Angular & SpringBoot REST APIs</li>
-                    </ul>
+                    <button type="button" id="check-title-btn" class="px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold shadow-lg shadow-blue-600/25 flex items-center justify-center gap-2 transition-all shrink-0">
+                        <i class="fa-solid fa-shield-halved"></i> Check Title
+                    </button>
                 </div>
 
-                <!-- Service 2 -->
-                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-indigo-500/50 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-laptop-code"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Software Development</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Robust desktop and enterprise applications built with clean object-oriented architecture, Hibernate, JDBC, and secure backends.</p>
-                    <ul class="space-y-2 text-xs text-slate-300">
-                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Java (J2EE, SpringBoot, Hibernate)</li>
-                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>C / C++ & Python Applications</li>
-                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Android Studio Mobile Apps</li>
-                    </ul>
+                <!-- Sample Quick Chips -->
+                <div class="mt-4 flex flex-wrap items-center gap-2 text-xs">
+                    <span class="text-slate-500 mr-1">Try sample:</span>
+                    <button type="button" class="sample-title-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition-colors">Accident and Crime Detection</button>
+                    <button type="button" class="sample-title-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition-colors">Real Estate Portal</button>
+                    <button type="button" class="sample-title-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition-colors">Automated Shopping Trolley</button>
+                    <button type="button" class="sample-title-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition-colors">AI Campus Waste Tracker</button>
                 </div>
 
-                <!-- Service 3 -->
-                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-emerald-500/50 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-brain"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">AI, Python & Smart Systems</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Innovative minor & major projects using Python, OpenCV, NLP, and real-time detection simulations for research-oriented students.</p>
-                    <ul class="space-y-2 text-xs text-slate-300">
-                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>OpenCV Detection & Alerts</li>
-                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>NLP & Academic AI Models</li>
-                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Research Paper Guidance (IJRAR)</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Value Added Banner -->
-            <div class="mt-10 bg-gradient-to-r from-blue-900/40 to-indigo-900/40 border border-blue-500/20 rounded-2xl p-6 flex flex-col md:flex-row items-center justify-between gap-6">
-                <div class="flex items-start gap-4">
-                    <div class="w-11 h-11 rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center text-xl shrink-0">
-                        <i class="fa-solid fa-chalkboard-user"></i>
-                    </div>
-                    <div>
-                        <h4 class="font-bold text-white">Includes 1-on-1 Code Explanation & Documentation Support</h4>
-                        <p class="text-sm text-slate-300 mt-1">Having served as a Minor/Major Project Incharge at G. H. Raisoni University, I make sure you understand every line of code for your external viva.</p>
-                    </div>
-                </div>
-                <a href="#submit-project" class="shrink-0 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-colors">
-                    Request Quote
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== ABOUT ME & EDUCATION ==================== -->
-    <section id="about" class="content-layer py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-12">
-                <!-- About Text & Skills -->
-                <div class="lg:col-span-6">
-                    <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">About Me</span>
-                    <h2 class="text-3xl font-bold text-white mt-2 mb-5">Educator, Mentor & Full Stack Developer</h2>
-                    <p class="text-slate-400 leading-relaxed mb-4">
-                        I am a motivated and dedicated Computer Science Engineering professional with deep expertise in programming, web development, databases, and emerging technologies. My passion lies in teaching, research, and guiding students in technical subjects and academic projects.
-                    </p>
-                    <p class="text-slate-400 leading-relaxed mb-8">
-                        With over <strong class="text-slate-200">400+ students trained</strong> across programming institutes and university labs, I bring practical industry experience together with academic precision to help students excel in their final year submissions.
-                    </p>
-
-                    <!-- Technical Skills Grid -->
-                    <h3 class="text-lg font-bold text-white mb-4">Technical Skills</h3>
-                    <div class="space-y-4">
-                        <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
-                            <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Programming Languages</span>
-                            <p class="text-sm text-slate-200 mt-1">C, C++, Java, Python</p>
-                        </div>
-                        <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
-                            <span class="text-xs font-semibold text-indigo-400 uppercase tracking-wider">Web Development</span>
-                            <p class="text-sm text-slate-200 mt-1">HTML, CSS, JavaScript, PHP, Angular, Bootstrap</p>
-                        </div>
-                        <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
-                            <span class="text-xs font-semibold text-emerald-400 uppercase tracking-wider">Frameworks, Databases & Tools</span>
-                            <p class="text-sm text-slate-200 mt-1">SpringBoot, Hibernate, JDBC, J2EE, SMTP, MySQL, MongoDB (NoSQL), Android Studio, NetBeans, Visual Studio, GitHub</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Education Timeline -->
-                <div class="lg:col-span-6">
-                    <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">Academic Background</span>
-                    <h2 class="text-3xl font-bold text-white mt-2 mb-6">Education</h2>
-                    <div class="space-y-5 relative before:absolute before:inset-y-0 before:left-5 before:w-0.5 before:bg-slate-800">
-                        <!-- Masters -->
-                        <div class="relative pl-14">
-                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-blue-500 ring-4 ring-slate-950"></div>
-                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-                                <span class="text-xs font-semibold text-blue-400">Jul '26 • Nagpur</span>
-                                <h3 class="text-base font-bold text-white mt-1">Master's in Computer Science and Engineering</h3>
-                                <p class="text-sm text-slate-400 mt-0.5">G. H. Raisoni SkillTech Nagpur University</p>
+                <!-- Results Area -->
+                <div id="checker-results" class="hidden mt-8 space-y-6 animate-fade-in">
+                    <!-- Status Banner -->
+                    <div id="checker-status-card" class="rounded-xl p-5 border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="flex items-start gap-3.5">
+                            <div id="checker-status-icon" class="w-11 h-11 rounded-xl flex items-center justify-center text-xl shrink-0"></div>
+                            <div>
+                                <h3 id="checker-status-title" class="text-lg font-bold text-white"></h3>
+                                <p id="checker-status-desc" class="text-sm text-slate-300 mt-0.5"></p>
                             </div>
                         </div>
-                        <!-- Bachelors -->
-                        <div class="relative pl-14">
-                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-950"></div>
-                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-                                <span class="text-xs font-semibold text-indigo-400">Aug '23 • Nagpur | GPA: 6.11</span>
-                                <h3 class="text-base font-bold text-white mt-1">Bachelor's in Computer Science and Engineering</h3>
-                                <p class="text-sm text-slate-400 mt-0.5">Rajiv Gandhi College of Engineering and Research (RGCER)</p>
+                        <div class="text-left sm:text-right shrink-0">
+                            <span class="text-[11px] uppercase tracking-wider text-slate-400 block">Max Similarity</span>
+                            <span id="checker-max-score" class="text-2xl font-extrabold text-white">0%</span>
+                        </div>
+                    </div>
+
+                    <!-- Similar Previous Year Matches -->
+                    <div id="similar-matches-wrapper" class="hidden">
+                        <h4 class="text-sm font-semibold text-slate-300 uppercase tracking-wider mb-3">
+                            <i class="fa-solid fa-layer-group text-blue-400 mr-1.5"></i> Similar Previous Year Titles Found
+                        </h4>
+                        <div id="similar-matches-list" class="grid sm:grid-cols-2 gap-3"></div>
+                    </div>
+
+                    <!-- Title Strength Analyzer (Today's Generation) -->
+                    <div id="title-strength-card" class="rounded-xl p-5 border bg-slate-950/70 border-slate-800">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+                            <div class="flex items-center gap-3">
+                                <div id="strength-icon" class="w-10 h-10 rounded-xl flex items-center justify-center text-lg shrink-0"></div>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-slate-300 uppercase tracking-wider">Title Strength (2026 Industry Standards)</h4>
+                                    <p id="strength-label" class="text-lg font-bold text-white"></p>
+                                </div>
+                            </div>
+                            <div class="text-left sm:text-right">
+                                <span class="text-[11px] uppercase tracking-wider text-slate-400 block">Strength Score</span>
+                                <span id="strength-score" class="text-2xl font-extrabold text-white">0/100</span>
                             </div>
                         </div>
-                        <!-- Diploma -->
-                        <div class="relative pl-14">
-                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-slate-950"></div>
-                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-                                <span class="text-xs font-semibold text-emerald-400">Jan '20 • Nagpur | GPA: 6.77</span>
-                                <h3 class="text-base font-bold text-white mt-1">Diploma in Computer Science</h3>
-                                <p class="text-sm text-slate-400 mt-0.5">Anjuman Polytechnic College, Sadar</p>
+                        <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden mb-3">
+                            <div id="strength-bar" class="h-full rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                        <p id="strength-feedback" class="text-sm text-slate-300 leading-relaxed"></p>
+                    </div>
+
+                    <!-- Related Journals & Research Papers -->
+                    <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-6">
+                        <div class="flex items-center gap-2.5 mb-3">
+                            <div class="w-9 h-9 rounded-lg bg-cyan-500/20 text-cyan-300 flex items-center justify-center">
+                                <i class="fa-solid fa-book-open-reader"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-base font-bold text-white">Related Journals & Research Papers</h4>
+                                <p class="text-xs text-cyan-300">Direct links to explore published papers for your literature survey</p>
                             </div>
                         </div>
-                        <!-- High School -->
-                        <div class="relative pl-14">
-                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-cyan-500 ring-4 ring-slate-950"></div>
-                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-                                <span class="text-xs font-semibold text-cyan-400">Mar '16 • Nagpur | GPA: 6.34</span>
-                                <h3 class="text-base font-bold text-white mt-1">High School in SSC</h3>
-                                <p class="text-sm text-slate-400 mt-0.5">Blue Diamond English High School</p>
+                        <div id="related-journals-list" class="grid sm:grid-cols-2 gap-3 mt-4"></div>
+                    </div>
+
+                    <!-- Innovation & Guidance Section -->
+                    <div class="bg-gradient-to-br from-indigo-950/60 to-slate-900 border border-indigo-500/30 rounded-xl p-6">
+                        <div class="flex items-center gap-2.5 mb-3">
+                            <div class="w-9 h-9 rounded-lg bg-indigo-500/20 text-indigo-300 flex items-center justify-center">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-base font-bold text-white">Innovation & Enhancement Guidance</h4>
+                                <p class="text-xs text-indigo-300">How to make this project unique, modern, and viva-ready</p>
                             </div>
                         </div>
-                        <!-- Certifications -->
-                        <div class="relative pl-14">
-                            <div class="absolute left-3 top-1.5 w-4 h-4 rounded-full bg-amber-500 ring-4 ring-slate-950"></div>
-                            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-                                <span class="text-xs font-semibold text-amber-400">Jan '24 • Certifications</span>
-                                <h3 class="text-base font-bold text-white mt-1">Professional Credentials</h3>
-                                <p class="text-sm text-slate-400 mt-0.5">Advanced Program on Java Full Stack Development • Postman API</p>
-                            </div>
+                        <ul id="innovation-guidance-list" class="space-y-2.5 text-sm text-slate-300 mt-4"></ul>
+                        <div class="mt-5 pt-4 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <p class="text-xs text-slate-400">Want to lock this title and start development with 1-on-1 mentorship?</p>
+                            <button type="button" id="use-title-btn" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition-colors shrink-0">
+                                Use This Title in Project Form <i class="fa-solid fa-arrow-down ml-1"></i>
+                            </button>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== EXPERIENCE SECTION ==================== -->
-    <section id="experience" class="content-layer py-20 bg-slate-900/40 backdrop-blur-sm border-y border-slate-800/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">Career Journey</span>
-                <h2 class="text-3xl font-bold text-white mt-2">Work & Teaching Experience</h2>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-6">
-                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
-                    <div class="flex items-start justify-between gap-2 mb-3">
-                        <div>
-                            <h3 class="font-bold text-white text-lg">Teaching Assistant</h3>
-                            <p class="text-blue-400 text-sm">G. H. Raisoni University, Amravati (Nagpur)</p>
-                        </div>
-                        <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold shrink-0">Feb '25 – Present</span>
-                    </div>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Class Incharge, Lab Incharge, and Minor/Major Project Incharge for B.Tech students. Taught NLP, Web Development, DBMS, MongoDB, and Python to 3rd and final-year students with hands-on project guidance and documentation.
-                    </p>
-                </div>
-
-                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
-                    <div class="flex items-start justify-between gap-2 mb-3">
-                        <div>
-                            <h3 class="font-bold text-white text-lg">Technical Trainer / Programming Tutor</h3>
-                            <p class="text-blue-400 text-sm">Disha Computer Institute, Nagpur</p>
-                        </div>
-                        <span class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold shrink-0">Mar '19 – Apr '25</span>
-                    </div>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Taught 400+ students academic-level programming languages including C, C++, Java, Python, and Web Development through classroom teaching and personalized one-to-one sessions.
-                    </p>
-                </div>
-
-                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
-                    <div class="flex items-start justify-between gap-2 mb-3">
-                        <div>
-                            <h3 class="font-bold text-white text-lg">Java Development using Angular</h3>
-                            <p class="text-blue-400 text-sm">Anudip Foundation (Remote)</p>
-                        </div>
-                        <span class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold shrink-0">Sep '23 – Jan '24</span>
-                    </div>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Built full-stack web applications using Java SpringBoot, Angular, and MySQL with secure user authentication and RESTful APIs.
-                    </p>
-                </div>
-
-                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
-                    <div class="flex items-start justify-between gap-2 mb-3">
-                        <div>
-                            <h3 class="font-bold text-white text-lg">Full Stack Web Developer</h3>
-                            <p class="text-blue-400 text-sm">INFOVIRTECH (Remote) • Arya Institute MKCL</p>
-                        </div>
-                        <span class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold shrink-0">2020 – 2024</span>
-                    </div>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Developed responsive web solutions and delivered technical training as a programming tutor at Arya Computer Institute MKCL, Nagpur.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== FEATURED PROJECTS ==================== -->
-    <section id="projects" class="content-layer py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-blue-400 font-semibold text-sm uppercase tracking-wider">Portfolio</span>
-                <h2 class="text-3xl font-bold text-white mt-2">Featured Academic & Web Projects</h2>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-8">
-                <!-- Project 1 -->
-                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-blue-500/40 transition-all">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 text-xs font-semibold">AI & Computer Vision</span>
-                        <span class="text-xs text-slate-500">May '26 • GH Raisoni</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Accident and Crime Detection Simulation</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Developed using Python, OpenCV, and AI-based techniques to monitor surveillance footage and detect accidents, suspicious activities, and public safety threats in real time with automated alerts.
-                    </p>
-                    <div class="flex flex-wrap gap-2 text-xs">
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Python</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">OpenCV</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">AI Alerts</span>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-indigo-500/40 transition-all">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 text-xs font-semibold">Full Stack Web</span>
-                        <span class="text-xs text-slate-500">Mar '25 • Anudip Foundation</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">EStateGo – Real Estate Portal</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Java SpringBoot and Angular web application backed by MySQL with security authentication, enabling users to buy, sell, and rent properties seamlessly.
-                    </p>
-                    <div class="flex flex-wrap gap-2 text-xs">
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Java SpringBoot</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Angular</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">MySQL</span>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-emerald-500/40 transition-all">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold">Android & IoT • Published</span>
-                        <span class="text-xs text-slate-500">Feb '23 • RGCER</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">TROlly – Automated Shopping Trolley</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Java-based Android Studio mobile app integrated with a barcode reader chip to reduce customer billing wait times. Published in IJRAR & uploaded on ResearchGate.
-                    </p>
-                    <div class="flex flex-wrap gap-2 text-xs">
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Java</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Android Studio</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Barcode Hardware</span>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="tilt-3d bg-slate-900/85 backdrop-blur-md border border-slate-800 rounded-2xl p-6 hover:border-amber-500/40 transition-all">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-semibold">Web Application</span>
-                        <span class="text-xs text-slate-500">Dec '22 • RGCER</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">CampusMaiDhundo – Online Purchase Site</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        A student-centric web platform allowing students to rent and buy educational products like laptops and books from fellow students using PHP & MySQL.
-                    </p>
-                    <div class="flex flex-wrap gap-2 text-xs">
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">HTML/CSS/JS</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">PHP</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">MySQL</span>
                     </div>
                 </div>
             </div>
@@ -639,9 +451,7 @@
                             <h4 id="success-heading" class="text-lg font-bold text-white">Project Request Sent!</h4>
                             <p id="summary-text" class="text-sm text-slate-300 mt-1 leading-relaxed"></p>
                             <div class="mt-4 flex flex-wrap gap-3">
-                                <a id="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition-colors">
-                                    <i class="fa-brands fa-whatsapp text-lg"></i> Also Send via WhatsApp
-                                </a>
+                               
                                 <a id="email-btn" href="#" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition-colors">
                                     <i class="fa-solid fa-envelope"></i> Open in Email App
                                 </a>
@@ -669,17 +479,11 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div class="text-center sm:text-left">
                 <p class="font-bold text-white">Kunal Kanchankar</p>
-                <p class="text-xs text-slate-500 mt-1">Gorewada Road, Nagpur, Maharashtra, India • +91 9766748159</p>
+                <p class="text-xs text-slate-500 mt-1"> Nagpur, Maharashtra, India </p>
             </div>
             <div class="flex items-center gap-4 text-slate-400">
                 <a href="mailto:kanchankarkunal18@gmail.com" aria-label="Email" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-white hover:border-blue-500 transition-colors">
                     <i class="fa-solid fa-envelope"></i>
-                </a>
-                <a href="tel:+919766748159" aria-label="Phone" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-white hover:border-blue-500 transition-colors">
-                    <i class="fa-solid fa-phone"></i>
-                </a>
-                <a href="https://wa.me/919766748159" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-emerald-400 hover:border-emerald-500 transition-colors">
-                    <i class="fa-brands fa-whatsapp"></i>
                 </a>
             </div>
         </div>
@@ -797,7 +601,7 @@
             // Build formatted message for WhatsApp & mailto fallback
             const plainMessage = `Hello Kunal Sir,\n\nI would like to discuss my Final Year Project:\n- Name: ${entry.name}\n- Course: ${entry.level}\n- Contact: ${entry.contact}\n- Email: ${entry.email}\n- Project Title: ${entry.title}\n- Preferred Language: ${entry.language}\n- Target Publish Date: ${entry.date}`;
 
-            whatsappBtn.href = `https://wa.me/919766748159?text=${encodeURIComponent(plainMessage)}`;
+            
             emailBtn.href = `mailto:kanchankarkunal18@gmail.com?subject=${encodeURIComponent('Project Request: ' + entry.title)}&body=${encodeURIComponent(plainMessage)}`;
 
             // Send directly to kanchankarkunal18@gmail.com via FormSubmit AJAX endpoint
@@ -829,7 +633,7 @@
                 }
             } catch (err) {
                 successHeading.textContent = 'Request Saved — Ready to Send!';
-                summaryText.innerHTML = `Thank you, <strong class="text-white">${escapeHTML(entry.name)}</strong>! We couldn't auto-send right now (you may be offline or need to confirm your email once). Please click <strong class="text-white">Open in Email App</strong> or <strong class="text-white">Send via WhatsApp</strong> below to deliver it immediately.`;
+                summaryText.innerHTML = `Thank you, <strong class="text-white">${escapeHTML(entry.name)}</strong>! We couldn't auto-send right now (you may be offline or need to confirm your email once). Please click <strong class="text-white">Open in Email App</strong>  below to deliver it immediately.`;
             } finally {
                 submitBtn.disabled = false;
                 submitBtnText.textContent = 'Submit Project Request';
@@ -841,6 +645,299 @@
 
         // Initial render on load
         renderSavedRequests();
+
+        // ==================== PROJECT TITLE AVAILABILITY & SIMILARITY CHECKER ====================
+        // Previous year project titles database (referencing CV & common academic records)
+        const PREVIOUS_YEAR_PROJECTS = [
+            { title: "Accident and Crime Detection Simulation", year: "2026", domain: "AI / OpenCV", tech: "Python, OpenCV" },
+            { title: "EStateGo Real Estate Portal", year: "2025", domain: "Full Stack Web", tech: "Java SpringBoot, Angular, MySQL" },
+            { title: "Automated Shopping Trolley using Barcode Reader", year: "2023", domain: "Android & IoT", tech: "Java, Android Studio, Barcode Chip" },
+            { title: "CampusMaiDhundo Online Purchase Website", year: "2022", domain: "Web Development", tech: "HTML, CSS, PHP, JS, MySQL" },
+            { title: "Smart Attendance System using Face Recognition", year: "2024", domain: "AI / Computer Vision", tech: "Python, OpenCV, Flask" },
+            { title: "Hospital Management System", year: "2023", domain: "Web / Software", tech: "PHP, MySQL, Bootstrap" },
+            { title: "Online Examination Portal with Timer", year: "2024", domain: "Web Development", tech: "Java, SpringBoot, MySQL" },
+            { title: "Student Library Management System", year: "2022", domain: "Software Development", tech: "Java, JDBC, MySQL" },
+            { title: "E-Commerce Shopping Website with Payment Gateway", year: "2024", domain: "Full Stack Web", tech: "HTML, CSS, JS, PHP, MySQL" },
+            { title: "Blood Bank Management and Donor Finder", year: "2023", domain: "Web Development", tech: "PHP, MySQL, Bootstrap" }
+        ];
+
+        const STOP_WORDS = new Set(['a', 'an', 'the', 'and', 'or', 'of', 'in', 'on', 'for', 'to', 'with', 'using', 'based', 'by', 'from', 'is', 'at']);
+
+        function tokenizeTitle(str) {
+            return str
+                .toLowerCase()
+                .replace(/[^a-z0-9\s]/g, ' ')
+                .split(/\s+/)
+                .filter(w => w.length > 1 && !STOP_WORDS.has(w));
+        }
+
+        function calculateSimilarity(inputTitle, existingTitle) {
+            const a = inputTitle.trim().toLowerCase();
+            const b = existingTitle.trim().toLowerCase();
+            if (!a || !b) return 0;
+            if (a === b) return 100;
+
+            const tokensA = new Set(tokenizeTitle(a));
+            const tokensB = new Set(tokenizeTitle(b));
+            if (!tokensA.size || !tokensB.size) return 0;
+
+            let intersection = 0;
+            tokensA.forEach(token => {
+                if (tokensB.has(token)) intersection++;
+            });
+            const union = new Set([...tokensA, ...tokensB]).size;
+            const jaccard = intersection / union;
+
+            // Boost if one phrase contains the other
+            const containsBoost = (b.includes(a) || a.includes(b)) ? 0.25 : 0;
+            return Math.min(99, Math.round((jaccard + containsBoost) * 100));
+        }
+
+        function getInnovationSuggestions(title) {
+            const t = title.toLowerCase();
+            const tips = [];
+
+            if (t.includes('ai') || t.includes('detection') || t.includes('face') || t.includes('crime') || t.includes('accident') || t.includes('smart')) {
+                tips.push('Integrate real-time SMS / Email / Telegram alert notifications with geo-location coordinates when an event is detected.');
+                tips.push('Add a live analytics dashboard (charts of daily detections, accuracy metrics, and downloadable PDF reports).');
+                tips.push('Optimize the model for edge/low-latency processing and include a confidence score threshold slider for the admin.');
+            }
+            if (t.includes('portal') || t.includes('web') || t.includes('commerce') || t.includes('shopping') || t.includes('booking') || t.includes('campus') || t.includes('hospital') || t.includes('library')) {
+                tips.push('Add Role-Based Access Control (Admin, Staff, User) with JWT/Spring Security authentication and email OTP verification.');
+                tips.push('Include an AI-powered chatbot or smart recommendation engine to suggest relevant items/services based on user history.');
+                tips.push('Implement automated invoice/receipt generation (PDF), dark mode toggle, and mobile-first PWA support.');
+            }
+            if (t.includes('android') || t.includes('app') || t.includes('trolley') || t.includes('barcode') || t.includes('iot')) {
+                tips.push('Add offline-first local caching (SQLite/Room) so the app continues working during low network connectivity and syncs later.');
+                tips.push('Integrate QR/UPI mock payment checkout and digital bill sharing to completely eliminate physical queues.');
+            }
+
+            if (tips.length < 3) {
+                tips.push('Incorporate a real-time analytics dashboard with visual graphs and CSV/PDF export for project reviewers.');
+                tips.push('Deploy a live cloud demo and include unit testing results to impress external examiners during your final viva.');
+            }
+            return tips.slice(0, 4);
+        }
+
+        const titleCheckInput = document.getElementById('title-check-input');
+        const checkTitleBtn = document.getElementById('check-title-btn');
+        const checkerResults = document.getElementById('checker-results');
+        const statusCard = document.getElementById('checker-status-card');
+        const statusIcon = document.getElementById('checker-status-icon');
+        const statusTitle = document.getElementById('checker-status-title');
+        const statusDesc = document.getElementById('checker-status-desc');
+        const maxScoreEl = document.getElementById('checker-max-score');
+        const matchesWrapper = document.getElementById('similar-matches-wrapper');
+        const matchesList = document.getElementById('similar-matches-list');
+        const guidanceList = document.getElementById('innovation-guidance-list');
+        const useTitleBtn = document.getElementById('use-title-btn');
+
+        // Title Strength Analyzer elements
+        const strengthIcon = document.getElementById('strength-icon');
+        const strengthLabel = document.getElementById('strength-label');
+        const strengthScoreEl = document.getElementById('strength-score');
+        const strengthBar = document.getElementById('strength-bar');
+        const strengthFeedback = document.getElementById('strength-feedback');
+        const journalsList = document.getElementById('related-journals-list');
+
+        function evaluateTitleStrength(title) {
+            const t = title.toLowerCase();
+            const words = tokenizeTitle(title);
+            let score = 35;
+            const modernKeywords = ['ai', 'ml', 'machine learning', 'deep learning', 'nlp', 'llm', 'genai', 'iot', 'blockchain', 'cloud', 'cyber', 'security', 'opencv', 'recognition', 'prediction', 'automation', 'smart', 'real-time', 'realtime', 'analytics', 'recommendation', 'chatbot', 'spring', 'react', 'angular', 'flutter', 'android', 'microservices', 'ar', 'vr'];
+            const basicKeywords = ['simple', 'basic', 'normal', 'mini', 'calculator', 'notepad', 'todo', 'to-do'];
+
+            const matchedModern = modernKeywords.filter(k => t.includes(k));
+            score += Math.min(40, matchedModern.length * 14);
+
+            if (words.length >= 4 && words.length <= 10) score += 15;
+            else if (words.length >= 3) score += 8;
+            else score -= 10;
+
+            if (basicKeywords.some(k => t.includes(k))) score -= 18;
+            score = Math.max(15, Math.min(98, score));
+
+            let rating, colorClass, barClass, iconHtml, iconBg, feedback;
+            if (score >= 75) {
+                rating = 'Strong & Modern Title';
+                colorClass = 'text-emerald-400';
+                barClass = 'bg-emerald-500';
+                iconBg = 'bg-emerald-500/20 text-emerald-400';
+                iconHtml = '<i class="fa-solid fa-fire"></i>';
+                feedback = `Great choice for today's generation! Your title includes modern tech relevance${matchedModern.length ? ` (${matchedModern.slice(0, 3).join(', ')})` : ''} and clear scope for both implementation and research publication.`;
+            } else if (score >= 50) {
+                rating = 'Moderate Title — Can Be Stronger';
+                colorClass = 'text-amber-400';
+                barClass = 'bg-amber-500';
+                iconBg = 'bg-amber-500/20 text-amber-400';
+                iconHtml = '<i class="fa-solid fa-bolt"></i>';
+                feedback = 'Your title is acceptable, but adding a modern differentiator (e.g., AI-based prediction, real-time analytics, cloud deployment, or security authentication) will make it stand out to recruiters and examiners.';
+            } else {
+                rating = 'Weak / Generic Title';
+                colorClass = 'text-rose-400';
+                barClass = 'bg-rose-500';
+                iconBg = 'bg-rose-500/20 text-rose-400';
+                iconHtml = '<i class="fa-solid fa-circle-down"></i>';
+                feedback = 'This title feels too generic or outdated for today\'s industry expectations. Try specifying the exact technology (like AI, OpenCV, SpringBoot, IoT) and the real-world problem it solves.';
+            }
+
+            return { score, rating, colorClass, barClass, iconHtml, iconBg, feedback };
+        }
+
+        function getRelatedJournals(title) {
+            const q = encodeURIComponent(title.trim());
+            return [
+                {
+                    name: 'Google Scholar',
+                    desc: 'Find peer-reviewed papers, citations & PDFs',
+                    badge: 'Best Overall',
+                    url: `https://scholar.google.com/scholar?q=${q}`
+                },
+                {
+                    name: 'IEEE Xplore',
+                    desc: 'Engineering & computer science conference papers',
+                    badge: 'Top Indexed',
+                    url: `https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=${q}`
+                },
+                {
+                    name: 'ResearchGate',
+                    desc: 'Academic preprints & project publications',
+                    badge: 'Open Access',
+                    url: `https://www.researchgate.net/search/publication?q=${q}`
+                },
+                {
+                    name: 'SpringerLink',
+                    desc: 'Journals, book chapters & applied research',
+                    badge: 'Scopus',
+                    url: `https://link.springer.com/search?query=${q}`
+                },
+                {
+                    name: 'arXiv Preprints',
+                    desc: 'Latest AI, ML & computer science preprints',
+                    badge: '2026 Trends',
+                    url: `https://arxiv.org/search/?query=${q}&searchtype=all`
+                },
+                {
+                    name: 'IJRAR / IJERT Search',
+                    desc: 'Popular student project publication journals',
+                    badge: 'Student Friendly',
+                    url: `https://www.google.com/search?q=${encodeURIComponent(title + ' site:ijrar.org OR site:ijert.org')}`
+                }
+            ];
+        }
+
+        function runTitleCheck() {
+            const query = titleCheckInput.value.trim();
+            if (!query) {
+                titleCheckInput.focus();
+                return;
+            }
+
+            const matches = PREVIOUS_YEAR_PROJECTS
+                .map(proj => ({ ...proj, score: calculateSimilarity(query, proj.title) }))
+                .filter(proj => proj.score >= 25)
+                .sort((a, b) => b.score - a.score);
+
+            const maxScore = matches.length ? matches[0].score : 0;
+            maxScoreEl.textContent = `${maxScore}%`;
+
+            // Reset style classes
+            statusCard.className = 'rounded-xl p-5 border flex flex-col sm:flex-row sm:items-center justify-between gap-4';
+            statusIcon.className = 'w-11 h-11 rounded-xl flex items-center justify-center text-xl shrink-0';
+
+            if (maxScore >= 70) {
+                statusCard.classList.add('bg-rose-500/10', 'border-rose-500/30');
+                statusIcon.classList.add('bg-rose-500/20', 'text-rose-400');
+                statusIcon.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i>';
+                statusTitle.textContent = 'Already Used / High Similarity Detected';
+                statusDesc.textContent = 'A very similar title exists in the previous year records. Please add a unique innovation module or modify the scope using the guidance below.';
+            } else if (maxScore >= 30) {
+                statusCard.classList.add('bg-amber-500/10', 'border-amber-500/30');
+                statusIcon.classList.add('bg-amber-500/20', 'text-amber-400');
+                statusIcon.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i>';
+                statusTitle.textContent = 'Partially Similar — Available with Modifications';
+                statusDesc.textContent = 'Some keywords match previous year projects. You can proceed by clearly highlighting new features or combining modern technologies.';
+            } else {
+                statusCard.classList.add('bg-emerald-500/10', 'border-emerald-500/30');
+                statusIcon.classList.add('bg-emerald-500/20', 'text-emerald-400');
+                statusIcon.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
+                statusTitle.textContent = 'Title Appears Available & Unique!';
+                statusDesc.textContent = 'No strong match found in the previous year database. Check the innovation tips below to make it even stronger.';
+            }
+
+            if (matches.length) {
+                matchesWrapper.classList.remove('hidden');
+                matchesList.innerHTML = matches.slice(0, 4).map(m => `
+                    <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4 flex items-start justify-between gap-3">
+                        <div class="min-w-0">
+                            <h5 class="text-sm font-bold text-white truncate">${escapeHTML(m.title)}</h5>
+                            <p class="text-xs text-slate-400 mt-0.5">${escapeHTML(m.year)} • ${escapeHTML(m.domain)}</p>
+                            <p class="text-[11px] text-blue-400 mt-1">${escapeHTML(m.tech)}</p>
+                        </div>
+                        <span class="px-2 py-1 rounded-md text-xs font-bold shrink-0 ${m.score >= 70 ? 'bg-rose-500/15 text-rose-400' : 'bg-amber-500/15 text-amber-400'}">${m.score}%</span>
+                    </div>
+                `).join('');
+            } else {
+                matchesWrapper.classList.add('hidden');
+                matchesList.innerHTML = '';
+            }
+
+            const tips = getInnovationSuggestions(query);
+            guidanceList.innerHTML = tips.map(tip => `
+                <li class="flex items-start gap-2.5">
+                    <i class="fa-solid fa-wand-magic-sparkles text-indigo-400 mt-1 text-xs shrink-0"></i>
+                    <span>${escapeHTML(tip)}</span>
+                </li>
+            `).join('');
+
+            // Render Title Strength Analyzer
+            const strength = evaluateTitleStrength(query);
+            strengthIcon.className = `w-10 h-10 rounded-xl flex items-center justify-center text-lg shrink-0 ${strength.iconBg}`;
+            strengthIcon.innerHTML = strength.iconHtml;
+            strengthLabel.className = `text-lg font-bold ${strength.colorClass}`;
+            strengthLabel.textContent = strength.rating;
+            strengthScoreEl.textContent = `${strength.score}/100`;
+            strengthBar.className = `h-full rounded-full transition-all duration-500 ${strength.barClass}`;
+            strengthBar.style.width = `${strength.score}%`;
+            strengthFeedback.textContent = strength.feedback;
+
+            // Render Related Journals
+            const journals = getRelatedJournals(query);
+            journalsList.innerHTML = journals.map(j => `
+                <a href="${j.url}" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/90 hover:bg-slate-800/90 border border-slate-800 hover:border-cyan-500/40 rounded-xl p-4 flex items-start justify-between gap-3 transition-all">
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-2">
+                            <h5 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors">${escapeHTML(j.name)}</h5>
+                            <span class="text-[10px] px-1.5 py-0.5 rounded bg-cyan-500/10 text-cyan-300 shrink-0">${escapeHTML(j.badge)}</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-1">${escapeHTML(j.desc)}</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-slate-500 group-hover:text-cyan-400 text-xs mt-1 shrink-0 transition-colors"></i>
+                </a>
+            `).join('');
+
+            checkerResults.classList.remove('hidden');
+        }
+
+        checkTitleBtn.addEventListener('click', runTitleCheck);
+        titleCheckInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                runTitleCheck();
+            }
+        });
+        document.querySelectorAll('.sample-title-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                titleCheckInput.value = btn.textContent.trim();
+                runTitleCheck();
+            });
+        });
+        useTitleBtn.addEventListener('click', () => {
+            const titleField = document.getElementById('projectTitle');
+            titleField.value = titleCheckInput.value.trim();
+            document.getElementById('submit-project').scrollIntoView({ behavior: 'smooth' });
+            titleField.focus();
+        });
 
         // ==================== THREE.JS 3D BACKGROUND SCENE ====================
         function init3DBackground() {

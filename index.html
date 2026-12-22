@@ -510,7 +510,6 @@
                             <h3 class="text-lg font-bold text-white">Freelance IT Developer </h3>
                             <p class="text-sm text-blue-400 font-medium">Freelance Full Stack Developer & Project Consultant</p>
                         </div>
-                        <span class="text-xs px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 font-semibold self-start sm:self-center">Feb '25 – Present</span>
                     </div>
                     <p class="text-sm text-slate-400 mt-3 leading-relaxed">
                         Designing and developing responsive websites, database-driven applications, and customized software solutions. Delivering end-to-end development services, from requirement analysis and implementation to deployment and technical support.
@@ -987,76 +986,890 @@
 
         // ==================== PROJECT TITLE AVAILABILITY & SIMILARITY CHECKER ====================
         // Previous year project titles database (referencing CV & common academic records)
-        const PREVIOUS_YEAR_PROJECTS = [
-            { title: "Accident and Crime Detection Simulation", year: "2026", domain: "AI / OpenCV", tech: "Python, OpenCV" },
-            { title: "EStateGo Real Estate Portal", year: "2025", domain: "Full Stack Web", tech: "Java SpringBoot, Angular, MySQL" },
-            { title: "Automated Shopping Trolley using Barcode Reader", year: "2023", domain: "Android & IoT", tech: "Java, Android Studio, Barcode Chip" },
-            { title: "CampusMaiDhundo Online Purchase Website", year: "2022", domain: "Web Development", tech: "HTML, CSS, PHP, JS, MySQL" },
-            { title: "Smart Attendance System using Face Recognition", year: "2024", domain: "AI / Computer Vision", tech: "Python, OpenCV, Flask" },
-            { title: "Hospital Management System", year: "2023", domain: "Web / Software", tech: "PHP, MySQL, Bootstrap" },
-            { title: "Online Examination Portal with Timer", year: "2024", domain: "Web Development", tech: "Java, SpringBoot, MySQL" },
-            { title: "Student Library Management System", year: "2022", domain: "Software Development", tech: "Java, JDBC, MySQL" },
-            { title: "E-Commerce Shopping Website with Payment Gateway", year: "2024", domain: "Full Stack Web", tech: "HTML, CSS, JS, PHP, MySQL" },
-            { title: "Blood Bank Management and Donor Finder", year: "2023", domain: "Web Development", tech: "PHP, MySQL, Bootstrap" }
-        ];
+        
+const PREVIOUS_YEAR_PROJECTS = [
+    // ================= VIII 2023 =================
+    ...[
+        "Decentralized P2P File Sharing",
+        "Designing a system using NLP for summarizing a text and retaining crucial points in text",
+        "Air Canvas using Numpy, OpenCV",
+        "Meetings & More - A Conference Management System",
+        "AliveVPN App",
+        "Financial Illiteracy And It’s Solution",
+        "TOXIC COMMENT IDENTIFICATION",
+        "An Approach Towards Decentralized E-voting System",
+        "DEVELOPING AN E-COMMERCE WEB APPLICATION WITH REACT JS & FIREBASE",
+        "Med Assist Android Application",
+        "Detection of vampire attacks in adhoc wireless sensor networks using plgp protocol",
+        "Management of EHRs",
+        "Automated Shopping Trolley",
+        "Visualizing and Forecasting of Stocks",
+        "Recruitment App",
+        "Hospital Management system",
+        "HAND SIGN LANGUAGE DETECTION",
+        "securing Covid 19 supply chain",
+        "Face Recognition using Open cv",
+        "Stress detection",
+        "Sentiment Analysis",
+        "Digital Voting System using Face Recognition",
+        "Prediction analysis using deep learning smart health care in cloud",
+        "IPL Dashboard Web application",
+        "Finger Print Door Lock",
+        "Water quality monitoring system based on internet of things",
+        "Diabetes prediction",
+        "DUAL ACCESS CONTROL FOR CLOUD-BASED DATA STORAGE AND SHARING",
+        "Sarcasm Detection Analysis - Rule Based Approach",
+        "Auto Detection of Personal Protective Equipment on Human"
+    ].map(title => ({
+    title,
+    year: "2023",
+    batch: "VIII 2023"
+})),
 
-        const STOP_WORDS = new Set(['a', 'an', 'the', 'and', 'or', 'of', 'in', 'on', 'for', 'to', 'with', 'using', 'based', 'by', 'from', 'is', 'at']);
+    // ================= VII 2025 =================
+    ...[
+        "Mediacal report analyzer",
+        "Psyche Compass",
+        "Job Nexus",
+        "AI Powered Symptom Checker",
+        "EV Market Growth Forecast",
+        "Automated Job Application Tracker & Manager",
+        "Expence Tracker Using (SERN)",
+        "Verification and Validation of certificate by Blockchain",
+        "Nation Post: A Blockchain based newsplatform",
+        "Phishing website Detection Using ML,LLM,NLP",
+        "D2S : SMART ORDER HUB",
+        "PROPERTY RENTING SYSTEM",
+        "KHET AI",
+        "AI Powered Complaint Analyzer",
+        "AI Powered Threat Detection",
+        "Hand Sign Detection",
+        "ECOVIA",
+        "CRACK IT UP : AI INTERVIEWER",
+        "Trainex",
+        "Plant Disease Identification",
+        "Lost and Found application",
+        "An intergrated Web based campus managment system",
+        "E-Commerce Web site with customer support",
+        "Med Assist- An AI medical ChatBot",
+        "Organic Food Traceability System",
+        "Real-time Conversion of sign Language to text-to-speech",
+        "SafeGuard A Smart Emergency Response Platform",
+        "DIGISEWA:A BLOCKCHAIN BASED DIGITAL LICENSE REGISTRATION",
+        "SANRAKSHA:A DIGITAL SHEILD",
+        "DRIVERINTEL",
+        "Land registration and evidence management system",
+        "Road Accident mapping and prediction",
+        "Hightech Automated Grocery Shop",
+        "Nutrition and healthy lifestyle",
+        "Payroll Managment System",
+        "Automatic Answer Checker",
+        "Intelligent Career Counselor",
+        "Blockchain Security Enhacement-To Detect Smart Contract Vulnerabilities",
+        "AI-Tax Advisor:(India-Specific)",
+        "An AI enabled smart donation management platform",
+        "Radiology meets DL",
+        "E-Commerce website for Ayurvedic Product",
+        "Findify app-A Product Finder",
+        "English Audio Translate to Marathi Audio",
+        "The Return Path",
+        "Humplay"
+    ].map(title => ({ title, year: "2025", batch: "VII 2025" })),
 
-        function tokenizeTitle(str) {
-            return str
-                .toLowerCase()
-                .replace(/[^a-z0-9\s]/g, ' ')
-                .split(/\s+/)
-                .filter(w => w.length > 1 && !STOP_WORDS.has(w));
+    // ================= VII 2025.1 =================
+    ...[
+        "Findify- product finding app",
+        "Payroll Management System",
+        "Verification and validation of documents using Blockchain",
+        "JobNexus",
+        "CRACK IT UP: AI INTERVIEWER",
+        "Heart disease prediction using ML",
+        "AI Tax Advisor (Indian Specific)",
+        "Injury response automation using qr scanning and health data access",
+        "Automatic answer checker",
+        "Land registration and evidence management system",
+        "दानWAY: An AI-Enabled Smart Donation Management Platform",
+        "Property renting system",
+        "E-commerce Website with Customer Support Chatbot",
+        "The ReturnPath: An AI-Powered Platform to Locate Missing Persons in Real Time",
+        "AI Powered Complaint Analyzer",
+        "Ecommerce website for ayurvedic product",
+        "E-commerce Website with Customer Support Chabot",
+        "Humplay",
+        "Whisper chef - AI powered Smart kitchen assistant with voice interface",
+        "Bone Fracture Detection for helping Radiologists",
+        "Phishing Website detection using ML,LLM and NLP",
+        "Intelligent Driver Behaviour Detection System",
+        "Sanrakshan",
+        "Automated Grocery Shop",
+        "An Integrated Web-Based Campus Management System",
+        "Plant Disease Monitoring System",
+        "Expenses tracker",
+        "AI Powered Symtptom Checker in Healthcare",
+        "Nutri Health",
+        "DigiSewa: Blockchain based digital licence and registration system"
+    ].map(title => ({ title, year: "2025", batch: "VII 2025.1" })),
+
+    // ================= VIII 2026 =================
+    ...[
+        "Agrigo- samrtcrop monitoring and resource management system",
+        "AgriSmart : A Crop registration and rending system",
+        "AI Powered Online Examination and Proctoring System",
+        "AI Powered Smart Data Analytics System",
+        "AI-Based Cloud Cost Optimization & Waste Detection System",
+        "AI-Based Entrance Vehicle Verification",
+        "Al Driven Operating System Resource Manager",
+        "Automated Handwritten Marathi Text Digitization using Transformers",
+        "Automatic LPG Gas Booking System",
+        "Billing Software with Predictive Payment & Cashflow Negotiation",
+        "BookMyGlam :- Salon management System",
+        "CargoSplit – A Smart Shared Logistics Space Platform for MSMEs",
+        "CiviCare - AI-powered platform for citizen complaints & infrastructure maintenance",
+        "Community Tool Library",
+        "Credit Card Fraud Detection Using AI",
+        "DesignStudio: An AI-Powered Real-Time 3D Merchandise Design Platform",
+        "Driver Alertness and Assistance System",
+        "Dual Access Control for Secure Cloud Data Storage & Sharing",
+        "E-Plug - Smart EV Charging Point For Two Wheelers",
+        "EventHive - Event planning and management platform",
+        "Farmet - An Intelligent Agriculture Support & Marketplace Platform",
+        "fitfusion",
+        "HemoMatch:Emergency Blood Matching System",
+        "Hybrid KNN-GAN Based Intrusion Detection System",
+        "Local Service Booking Platform",
+        "Lokarya - Collective Action for Betterment of Society",
+        "Medi Track - Smart Heathcare & AI-Based Consultation Platform",
+        "Niswarth : A Smart Beginning for Growing Smiles",
+        "Price Comparison and Price-Tracking Platform",
+        "Quantum Machine learning for Cyber attack prediction",
+        "Real time Android App Behavior Risk Analysis System",
+        "RetailRoute : Cognitive Retail Interactivity",
+        "ReviewX - The healthcare tracking app",
+        "Second Hand Gaming Components Online Marketplace",
+        "Smart ANPR system for gated community",
+        "Smart Footwear System Using Iot For Personal Security And Emergency Alerts",
+        "Smart medicine website for peoples and medical stores",
+        "Smart waste management and recycling coordination platform",
+        "SMART WASTE MANAGEMENT SYSTEM",
+        "Society complaint Management System",
+        "Society Networking Application",
+        "Street Info Hub - Citizens centric road damage awareness platform",
+        "System Immune",
+        "The Paw Story: An AI-Powered Dog Health Monitoring and Adoption Platform",
+        "TripSync - AI powered Social Travel Platform",
+        "Vanrakshak: An AI-Driven Forest Boundary Wildlife Monitoring & Alert System",
+        "Welth- AI Finance Platform"
+    ].map(title => ({ title, year: "2026", batch: "VIII 2026" })),
+
+    // ================= VII 2026 =================
+    ...[
+        "A Cloud Native Internal Developer Platform",
+        "AI -based Mess management system",
+        "AI Agent-Driven Datacentre Optimizer",
+        "AI Parenting Partner for Specially challenged childern",
+        "AI-Based Intelligent HSRP Compliance Screening and Decision Support System Using Computer Vision",
+        "AI-Driven Exercise Monitoring and Feedback System",
+        "AI-POWERED MUTUAL FUND INVESTMENT ASSISTANT",
+        "An Intelligent Decentralized Framework for Verified Quantification and Transparent Trading of Blue Carbon Assets",
+        "AR NAVIGATION SYSTEM FOR BLIND AND VISUALLY IMPAIRED PEOPLE",
+        "ATLAS - Where Travel meets AI",
+        "Automated bus scheduling and route management system",
+        "AvaHire - An AI powered recruitment system",
+        "BhumiGuide Intelligence",
+        "Bidsphere",
+        "Campus GPS System",
+        "CampusIQ: A Multi-Agent AI Platform for Intelligent School Management",
+        "car rental system",
+        "Coral Reef - where knowledge unites",
+        "CrimeVista: An AI Powered Geospatial Crime intelligence and predictive platform",
+        "DeepFake Shield: Multi-Modal GenAI Fraud Detection Pipeline",
+        "Digital Twin Platform for Enterprise Operations",
+        "EYRO: Intelligent Wearable Navigation And Assistance System",
+        "Farmshare rental application",
+        "Generative -Ai assistent bilboard video replacement using computer vision",
+        "GitBridge Careers : An AI-Driven GitHub Repository Analysis Platform for Careers Readiness and Assessment",
+        "Global Investment Intelligence Platform",
+        "IOT Based Smart shop Monitoring System",
+        "MediConnect - Smart Doctor Appointment and management System",
+        "ML-Based Smart Appliance Energy Monitoring System",
+        "MockMate AI - AI Powered Interview and Career Readiness Platform",
+        "Multimodal Biometric Attendance System Using CNN",
+        "Network Intrusion Detection System (NIDS)",
+        "Offline Emergency Communication Network Using ESP32 and LoRa Technology",
+        "PitWall AI Intelligent Formula1 Race Strategy and Telemetry Analysis Platform",
+        "PlaceX : Ai powered career operating system",
+        "Privacy-Preserving Local Retrieval-ALLM",
+        "QUANTUM ORDERFLOW ALGO",
+        "Real-Time Object Detection and Voice Guidance for Visually Impaired Using YOLOv8",
+        "RideMate – Smart Campus Ride Sharing Platform",
+        "Safar AI - Travel recommendation system",
+        "Secure Voting System Using Biometric Authentication with CNN-Based Fingerprint Liveness Detection",
+        "SecureVault: AI-Powered Data Protection using Cryptography and Blockchain",
+        "SHADOW: An Embodied AI Intelligence",
+        "Smart City Complaint Management System",
+        "Smart Park Management System",
+        "TapID - NFC based Digital Attendance System",
+        "Unified Public Grievance System using AI",
+        "Upstudy: Your all-in-one hub to manage coursework, track progress, and excel together",
+        "Vakilo - Ai",
+        "WaBot.AI: An AI-Powered SaaS Platform for Customer Engagement and Business Au"
+    ].map(title => ({ title, year: "2026", batch: "VII 2026" }))
+];
+
+
+// ================= STOP WORDS =================
+
+const STOP_WORDS = new Set([
+    'a', 'an', 'the', 'and', 'or', 'of', 'in',
+    'on', 'for', 'to', 'with', 'using', 'based',
+    'by', 'from', 'is', 'at'
+]);
+
+
+// ================= TOKENIZATION =================
+
+function tokenizeTitle(str) {
+    return str
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .split(/\s+/)
+        .filter(w => w.length > 1 && !STOP_WORDS.has(w));
+}
+
+
+// ================= SEARCH FUNCTION =================
+
+function searchPreviousProjects(searchText) {
+    const searchTokens = tokenizeTitle(searchText);
+
+    return PREVIOUS_YEAR_PROJECTS.filter(project => {
+        const projectTokens = tokenizeTitle(project.title);
+
+        return searchTokens.every(token =>
+            projectTokens.some(word => word.includes(token))
+        );
+    });
+}
+
+
+       function calculateSimilarity(inputTitle, existingTitle) {
+
+    const a = inputTitle.trim().toLowerCase();
+    const b = existingTitle.trim().toLowerCase();
+
+    if (!a || !b) return 0;
+    if (a === b) return 100;
+
+    const tokensA = new Set(tokenizeTitle(a));
+    const tokensB = new Set(tokenizeTitle(b));
+
+    if (!tokensA.size || !tokensB.size) return 0;
+
+    let intersection = 0;
+
+    tokensA.forEach(token => {
+        if (tokensB.has(token)) {
+            intersection++;
         }
+    });
 
-        function calculateSimilarity(inputTitle, existingTitle) {
-            const a = inputTitle.trim().toLowerCase();
-            const b = existingTitle.trim().toLowerCase();
-            if (!a || !b) return 0;
-            if (a === b) return 100;
+    const union = new Set([...tokensA, ...tokensB]).size;
 
-            const tokensA = new Set(tokenizeTitle(a));
-            const tokensB = new Set(tokenizeTitle(b));
-            if (!tokensA.size || !tokensB.size) return 0;
+    const jaccard = intersection / union;
 
-            let intersection = 0;
-            tokensA.forEach(token => {
-                if (tokensB.has(token)) intersection++;
+    // Check whether one title contains another
+    const containsBoost =
+        (b.includes(a) || a.includes(b)) ? 0.25 : 0;
+
+    return Math.min(
+        100,
+        Math.round((jaccard + containsBoost) * 100)
+    );
+}
+
+        
+// ======================================================
+// INTERNET-BASED PROJECT INNOVATION ANALYZER
+// Data Source: OpenAlex Research API
+// ======================================================
+
+let researchRequestId = 0;
+
+function ensureResearchGuidanceUI() {
+
+    let status = document.getElementById(
+        'dynamic-research-status'
+    );
+
+    if (!status) {
+        status = document.createElement('div');
+        status.id = 'dynamic-research-status';
+        status.className =
+            'mt-4 p-3 rounded-lg bg-slate-950/70 border border-slate-700 text-xs text-slate-300';
+
+        guidanceList.insertAdjacentElement('beforebegin', status);
+    }
+
+    let sources = document.getElementById(
+        'dynamic-research-sources'
+    );
+
+    if (!sources) {
+        sources = document.createElement('div');
+        sources.id = 'dynamic-research-sources';
+        sources.className = 'mt-5 space-y-3';
+
+        guidanceList.insertAdjacentElement('afterend', sources);
+    }
+
+    return { status, sources };
+}
+
+
+// Reconstruct abstract from OpenAlex inverted index
+
+function reconstructAbstract(invertedIndex) {
+
+    if (!invertedIndex) return '';
+
+    const words = [];
+
+    Object.entries(invertedIndex).forEach(
+        ([word, positions]) => {
+
+            positions.forEach(position => {
+                words[position] = word;
             });
-            const union = new Set([...tokensA, ...tokensB]).size;
-            const jaccard = intersection / union;
 
-            // Boost if one phrase contains the other
-            const containsBoost = (b.includes(a) || a.includes(b)) ? 0.25 : 0;
-            return Math.min(99, Math.round((jaccard + containsBoost) * 100));
+        }
+    );
+
+    return words.filter(Boolean).join(' ');
+}
+
+
+// Search academic publications from internet
+
+async function fetchResearchEvidence(title) {
+
+    const apiURL =
+        'https://api.openalex.org/works?' +
+        'search=' + encodeURIComponent(title) +
+        '&per-page=10' +
+        '&filter=is_retracted:false';
+
+    const response = await fetch(apiURL, {
+        method: 'GET',
+        headers: {
+            'Accept': 'application/json'
+        }
+    });
+
+    if (!response.ok) {
+        throw new Error(
+            'Research API returned status ' + response.status
+        );
+    }
+
+    const data = await response.json();
+
+    return (data.results || []).map(paper => {
+
+        const location = paper.primary_location || {};
+
+        return {
+            title: paper.title || 'Untitled Research',
+            year: paper.publication_year || 'N/A',
+
+            abstract: reconstructAbstract(
+                paper.abstract_inverted_index
+            ),
+
+            doi: paper.doi || '',
+
+            url:
+                paper.doi ||
+                location.landing_page_url ||
+                paper.id,
+
+            type: paper.type || 'Research Publication'
+        };
+
+    });
+}
+
+
+// Extract relevant technology and research keywords
+
+function extractResearchKeywords(text) {
+
+    const keywords = [
+        'artificial intelligence',
+        'machine learning',
+        'deep learning',
+        'computer vision',
+        'natural language processing',
+        'large language model',
+        'generative ai',
+        'blockchain',
+        'internet of things',
+        'cybersecurity',
+        'cloud computing',
+        'edge computing',
+        'federated learning',
+        'explainable ai',
+        'predictive analytics',
+        'real-time processing',
+        'recommendation system',
+        'biometric authentication',
+        'data privacy',
+        'object detection',
+        'automation'
+    ];
+
+    const content = text.toLowerCase();
+
+    return keywords.filter(keyword =>
+        content.includes(keyword)
+    );
+}
+
+
+// Generate project-specific innovation suggestions
+
+function getInnovationSuggestions(title, papers) {
+
+    const t = title.toLowerCase();
+
+    const researchText = papers
+        .map(p => p.title + ' ' + p.abstract)
+        .join(' ')
+        .toLowerCase();
+
+    const suggestions = [];
+
+    const add = (heading, description) => {
+
+        suggestions.push({
+            heading,
+            description
+        });
+
+    };
+
+
+    // 1. AI / MACHINE LEARNING
+
+    if (
+        /ai|machine learning|deep learning|prediction|intelligent|llm|genai/.test(t)
+    ) {
+
+        add(
+            'Advanced AI Model',
+            'Compare multiple machine learning or deep learning models and evaluate them using accuracy, precision, recall, F1-score and confusion matrix.'
+        );
+
+        add(
+            'Explainable AI',
+            'Integrate SHAP or LIME to explain why the AI model generates a particular prediction. Display feature importance to improve transparency.'
+        );
+
+        add(
+            'Continuous Model Improvement',
+            'Implement model versioning, performance monitoring and periodic retraining using newly collected and validated data.'
+        );
+    }
+
+
+    // 2. COMPUTER VISION
+
+    if (
+        /face|image|vision|detection|recognition|object|opencv|camera|surveillance|video|yolo/.test(t)
+    ) {
+
+        add(
+            'Real-Time Computer Vision',
+            'Use YOLO or an appropriate CNN architecture for real-time object or activity detection with confidence scores and annotated video output.'
+        );
+
+        add(
+            'Edge AI Implementation',
+            'Optimize the model using ONNX or TensorFlow Lite to reduce processing time and support deployment on low-resource devices.'
+        );
+
+        add(
+            'Intelligent Alert System',
+            'Generate event-based alerts with timestamps, image evidence and location information wherever relevant and privacy-permitted.'
+        );
+    }
+
+
+    // 3. WEB APPLICATION
+
+    if (
+        /web|portal|management|website|ecommerce|e-commerce|booking|marketplace|platform|system/.test(t)
+    ) {
+
+        add(
+            'Intelligent Recommendation Engine',
+            'Add personalized recommendations based on user preferences, interaction history and relevant application data.'
+        );
+
+        add(
+            'Secure Application Architecture',
+            'Implement role-based access control, secure authentication, input validation, audit logs and protection against common web vulnerabilities.'
+        );
+
+        add(
+            'Business Intelligence Dashboard',
+            'Create an interactive dashboard with operational KPIs, trend analysis, filters and CSV/PDF report generation.'
+        );
+    }
+
+
+    // 4. IOT / HARDWARE
+
+    if (
+        /iot|sensor|smart|device|monitoring|esp32|arduino|wearable|hardware/.test(t)
+    ) {
+
+        add(
+            'IoT Sensor Intelligence',
+            'Integrate suitable sensors and continuously collect data for monitoring, anomaly detection and automated decision-making.'
+        );
+
+        add(
+            'Cloud and Edge Integration',
+            'Use MQTT or an appropriate communication protocol to transfer sensor data to a cloud dashboard while supporting local processing.'
+        );
+
+        add(
+            'Predictive Maintenance',
+            'Analyse historical sensor readings to identify unusual patterns and predict potential device failures.'
+        );
+    }
+
+
+    // 5. BLOCKCHAIN / SECURITY
+
+    if (
+        /blockchain|security|cyber|voting|cryptography|privacy|secure|fraud/.test(t)
+    ) {
+
+        add(
+            'Advanced Security Layer',
+            'Introduce encryption, secure key management, multi-factor authentication and detailed security audit logs.'
+        );
+
+        add(
+            'Tamper Detection',
+            'Use cryptographic hashes and integrity verification to identify unauthorized changes to important records.'
+        );
+
+        add(
+            'Security Testing',
+            'Conduct vulnerability assessment, access-control testing and threat modelling. Document the results with appropriate security metrics.'
+        );
+    }
+
+
+    // 6. DOMAIN-SPECIFIC RECOMMENDATIONS
+
+    if (/health|medical|hospital|disease|patient|medicine|diagnosis/.test(t)) {
+
+        add(
+            'Healthcare Intelligence',
+            'Introduce risk assessment, explainable recommendations and doctor-in-the-loop validation. Protect patient data through appropriate access controls.'
+        );
+    }
+
+    if (/agri|farm|crop|plant|soil|agriculture/.test(t)) {
+
+        add(
+            'Precision Agriculture',
+            'Combine weather, soil and crop data to provide personalized irrigation, disease-risk and crop-management recommendations.'
+        );
+    }
+
+    if (/education|student|exam|attendance|learning|campus/.test(t)) {
+
+        add(
+            'Personalized Learning Analytics',
+            'Analyse student performance and learning patterns to identify weak topics and generate personalized improvement recommendations.'
+        );
+    }
+
+    if (/finance|bank|payment|investment|tax|expense|stock/.test(t)) {
+
+        add(
+            'Financial Intelligence',
+            'Introduce risk scoring, anomaly detection, forecasting and explainable financial insights using historical transaction data.'
+        );
+    }
+
+
+    // 7. ANALYSE RESEARCH PUBLICATIONS
+
+    const researchKeywords = extractResearchKeywords(researchText);
+
+    const uniqueKeywords = [
+        ...new Set(researchKeywords)
+    ];
+
+    if (uniqueKeywords.length > 0) {
+
+        add(
+            'Research Technology Trends',
+            'Related publications contain these recurring research themes: ' +
+            uniqueKeywords.slice(0, 6).join(', ') +
+            '. Evaluate which technologies are relevant to your proposed implementation.'
+        );
+
+    }
+
+
+    // 8. IDENTIFY POTENTIAL RESEARCH GAPS
+
+    if (papers.length > 0) {
+
+        const abstractsAvailable = papers.filter(
+            p => p.abstract && p.abstract.length > 100
+        ).length;
+
+        add(
+            'Potential Research Gap',
+            'Review the limitations and evaluation methods of the retrieved publications. Investigate whether your project can improve scalability, usability, accuracy, security, cost or real-world deployment. These are research directions to validate, not confirmed gaps.'
+        );
+
+        add(
+            'Experimental Validation',
+            `The search retrieved ${papers.length} related publications, including ${abstractsAvailable} with usable abstracts. Compare your proposed solution against relevant existing approaches using measurable evaluation criteria.`
+        );
+
+    } else {
+
+        add(
+            'Research Validation',
+            'Search Google Scholar and IEEE Xplore for related work. Identify existing solutions, their limitations and measurable improvements before claiming originality.'
+        );
+
+    }
+
+
+    // 9. COMMON PROJECT QUALITY IMPROVEMENTS
+
+    add(
+        'Deployment and Testing',
+        'Deploy a working demonstration, implement unit and integration testing, measure system performance and prepare technical documentation for project evaluation.'
+    );
+
+
+    // Remove duplicate suggestions and limit output
+
+    const unique = [];
+    const seen = new Set();
+
+    suggestions.forEach(item => {
+
+        const key = item.heading.toLowerCase();
+
+        if (!seen.has(key)) {
+            seen.add(key);
+            unique.push(item);
         }
 
-        function getInnovationSuggestions(title) {
-            const t = title.toLowerCase();
-            const tips = [];
+    });
 
-            if (t.includes('ai') || t.includes('detection') || t.includes('face') || t.includes('crime') || t.includes('accident') || t.includes('smart')) {
-                tips.push('Integrate real-time SMS / Email / Telegram alert notifications with geo-location coordinates when an event is detected.');
-                tips.push('Add a live analytics dashboard (charts of daily detections, accuracy metrics, and downloadable PDF reports).');
-                tips.push('Optimize the model for edge/low-latency processing and include a confidence score threshold slider for the admin.');
-            }
-            if (t.includes('portal') || t.includes('web') || t.includes('commerce') || t.includes('shopping') || t.includes('booking') || t.includes('campus') || t.includes('hospital') || t.includes('library')) {
-                tips.push('Add Role-Based Access Control (Admin, Staff, User) with JWT/Spring Security authentication and email OTP verification.');
-                tips.push('Include an AI-powered chatbot or smart recommendation engine to suggest relevant items/services based on user history.');
-                tips.push('Implement automated invoice/receipt generation (PDF), dark mode toggle, and mobile-first PWA support.');
-            }
-            if (t.includes('android') || t.includes('app') || t.includes('trolley') || t.includes('barcode') || t.includes('iot')) {
-                tips.push('Add offline-first local caching (SQLite/Room) so the app continues working during low network connectivity and syncs later.');
-                tips.push('Integrate QR/UPI mock payment checkout and digital bill sharing to completely eliminate physical queues.');
-            }
+    return unique.slice(0, 8);
+}
 
-            if (tips.length < 3) {
-                tips.push('Incorporate a real-time analytics dashboard with visual graphs and CSV/PDF export for project reviewers.');
-                tips.push('Deploy a live cloud demo and include unit testing results to impress external examiners during your final viva.');
-            }
-            return tips.slice(0, 4);
-        }
+
+// Display research sources
+
+function renderResearchSources(papers) {
+
+    const { sources } = ensureResearchGuidanceUI();
+
+    if (!papers.length) {
+
+        sources.innerHTML = `
+            <p class="text-xs text-amber-300">
+                No matching publications were returned.
+                Try a broader project title.
+            </p>
+        `;
+
+        return;
+    }
+
+    sources.innerHTML = `
+        <div class="border-t border-slate-700 pt-4">
+
+            <h5 class="text-sm font-bold text-cyan-300 mb-3">
+                <i class="fa-solid fa-globe mr-2"></i>
+                Internet Research Evidence
+            </h5>
+
+            <p class="text-xs text-slate-400 mb-3">
+                Related academic publications retrieved from OpenAlex.
+                Results are relevant search matches, not necessarily
+                direct validations of the proposed project.
+            </p>
+
+            <div class="space-y-2">
+
+                ${papers.slice(0, 8).map(paper => `
+
+                    <div class="bg-slate-900 border border-slate-700 rounded-lg p-3">
+
+                        <a href="${escapeHTML(paper.url)}"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="text-xs font-semibold text-cyan-300 hover:text-cyan-200">
+
+                            ${escapeHTML(paper.title)}
+
+                            <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+
+                        </a>
+
+                        <p class="text-[11px] text-slate-400 mt-1">
+
+                            Publication Year:
+                            ${escapeHTML(paper.year)}
+
+                        </p>
+
+                    </div>
+
+                `).join('')}
+
+            </div>
+
+            <p class="text-[10px] text-slate-500 mt-3">
+                Source: OpenAlex API
+            </p>
+
+        </div>
+    `;
+}
+
+
+// Main dynamic analysis controller
+
+async function analyseProjectInnovation(title) {
+
+    const requestId = ++researchRequestId;
+
+    const { status } = ensureResearchGuidanceUI();
+
+    status.className =
+        'mt-4 p-3 rounded-lg bg-blue-500/10 border border-blue-500/30 text-xs text-blue-300';
+
+    status.innerHTML = `
+        <i class="fa-solid fa-spinner fa-spin mr-2"></i>
+        Searching internet research publications and analysing
+        project innovation opportunities...
+    `;
+
+    guidanceList.innerHTML = '';
+    document.getElementById('dynamic-research-sources').innerHTML = '';
+
+    try {
+
+        const papers = await fetchResearchEvidence(title);
+
+        // Ignore outdated search results
+
+        if (requestId !== researchRequestId) return;
+
+        const suggestions = getInnovationSuggestions(
+            title,
+            papers
+        );
+
+        guidanceList.innerHTML = suggestions.map(item => `
+
+            <li class="flex items-start gap-3 mb-3">
+
+                <i class="fa-solid fa-wand-magic-sparkles text-indigo-400 mt-1 text-xs shrink-0"></i>
+
+                <div>
+
+                    <strong class="text-indigo-300">
+                        ${escapeHTML(item.heading)}
+                    </strong>
+
+                    <p class="text-slate-300 mt-1">
+                        ${escapeHTML(item.description)}
+                    </p>
+
+                </div>
+
+            </li>
+
+        `).join('');
+
+        renderResearchSources(papers);
+
+        status.className =
+            'mt-4 p-3 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-xs text-emerald-300';
+
+        status.innerHTML = `
+            <i class="fa-solid fa-circle-check mr-2"></i>
+            Internet analysis completed.
+            ${papers.length} related publications retrieved.
+        `;
+
+    } catch (error) {
+
+        if (requestId !== researchRequestId) return;
+
+        console.error('Research analysis error:', error);
+
+        const suggestions = getInnovationSuggestions(
+            title,
+            []
+        );
+
+        guidanceList.innerHTML = suggestions.map(item => `
+
+            <li class="flex items-start gap-3 mb-3">
+
+                <i class="fa-solid fa-lightbulb text-amber-400 mt-1 text-xs"></i>
+
+                <div>
+
+                    <strong class="text-indigo-300">
+                        ${escapeHTML(item.heading)}
+                    </strong>
+
+                    <p class="text-slate-300 mt-1">
+                        ${escapeHTML(item.description)}
+                    </p>
+
+                </div>
+
+            </li>
+
+        `).join('');
+
+        status.className =
+            'mt-4 p-3 rounded-lg bg-amber-500/10 border border-amber-500/30 text-xs text-amber-300';
+
+        status.innerHTML = `
+            <i class="fa-solid fa-triangle-exclamation mr-2"></i>
+            Live research search is currently unavailable.
+            Showing title-based recommendations instead.
+            Check your internet connection or API availability.
+        `;
+
+        renderResearchSources([]);
+
+    }
+
+}
+
 
         const titleCheckInput = document.getElementById('title-check-input');
         const checkTitleBtn = document.getElementById('check-title-btn');
@@ -1165,7 +1978,7 @@
             ];
         }
 
-        function runTitleCheck() {
+        async  function runTitleCheck() {
             const query = titleCheckInput.value.trim();
             if (!query) {
                 titleCheckInput.focus();
@@ -1210,8 +2023,14 @@
                     <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4 flex items-start justify-between gap-3">
                         <div class="min-w-0">
                             <h5 class="text-sm font-bold text-white truncate">${escapeHTML(m.title)}</h5>
-                            <p class="text-xs text-slate-400 mt-0.5">${escapeHTML(m.year)} • ${escapeHTML(m.domain)}</p>
-                            <p class="text-[11px] text-blue-400 mt-1">${escapeHTML(m.tech)}</p>
+                            <p class="text-xs text-slate-400 mt-1">
+    <i class="fa-regular fa-calendar mr-1"></i>
+    Academic Year: ${escapeHTML(m.year || 'N/A')}
+</p>
+<p class="text-[11px] text-blue-400 mt-1">
+    <i class="fa-solid fa-graduation-cap mr-1"></i>
+    Batch: ${escapeHTML(m.batch || 'Not Specified')}
+</p>
                         </div>
                         <span class="px-2 py-1 rounded-md text-xs font-bold shrink-0 ${m.score >= 70 ? 'bg-rose-500/15 text-rose-400' : 'bg-amber-500/15 text-amber-400'}">${m.score}%</span>
                     </div>
@@ -1221,13 +2040,8 @@
                 matchesList.innerHTML = '';
             }
 
-            const tips = getInnovationSuggestions(query);
-            guidanceList.innerHTML = tips.map(tip => `
-                <li class="flex items-start gap-2.5">
-                    <i class="fa-solid fa-wand-magic-sparkles text-indigo-400 mt-1 text-xs shrink-0"></i>
-                    <span>${escapeHTML(tip)}</span>
-                </li>
-            `).join('');
+           // Run live internet-based innovation analysis
+            await analyseProjectInnovation(query);
 
             // Render Title Strength Analyzer
             const strength = evaluateTitleStrength(query);
